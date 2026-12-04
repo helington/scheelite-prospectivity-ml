@@ -1,0 +1,5205 @@
+{
+  "metrics": {
+    "protocolo": "E4",
+    "modelo": "XGBoost",
+    "fold": 3,
+    "cenario": "S4_Bi_MI",
+    "folha": "Catol\u00e9 da Rocha",
+    "auc": 0.7282546082949309,
+    "ap": 0.1457695640552607,
+    "f1": 0.1875,
+    "recall": 0.42857142857142855,
+    "precision": 0.12,
+    "accuracy": 0.8015267175572519,
+    "pid": 38,
+    "k": 2,
+    "features": [
+      "BI_PPM",
+      "ZN_PPM"
+    ],
+    "params": {
+      "subsample": 0.8,
+      "reg_lambda": 10,
+      "n_estimators": 200,
+      "max_depth": 7,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    },
+    "candidate": 6,
+    "fit_seconds": 0.03040970800066134,
+    "predict_seconds": 0.0022912500007805647
+  },
+  "predictions": [
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 604,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5367258787155151
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 605,
+      "y": 0,
+      "pred": 1,
+      "score": 0.52716463804245
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 606,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37244802713394165
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 607,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6804274320602417
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 608,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6492122411727905
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 609,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4963143467903137
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 610,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4450106918811798
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 611,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5316216945648193
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 612,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6483939290046692
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 613,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5017209053039551
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 614,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3746560513973236
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 615,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4344036877155304
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 616,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4138490557670593
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 617,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3917278051376343
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 618,
+      "y": 0,
+      "pred": 0,
+      "score": 0.435124933719635
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 619,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6442898511886597
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 620,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5926699042320251
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 621,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5266603827476501
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 622,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5242243409156799
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 623,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5262209177017212
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 624,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5193706154823303
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 625,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5328516364097595
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 626,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2660106122493744
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 627,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 628,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24184197187423706
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 629,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2419881373643875
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 630,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28393787145614624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 631,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 632,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26340046525001526
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 633,
+      "y": 0,
+      "pred": 0,
+      "score": 0.27849888801574707
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 634,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2422580122947693
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 635,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2462441325187683
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 636,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 637,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24302329123020172
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 638,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 639,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2419881373643875
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 640,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 641,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 642,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7000600099563599
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 643,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5433573722839355
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 644,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 645,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 646,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 647,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 648,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 649,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3840702772140503
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 650,
+      "y": 0,
+      "pred": 0,
+      "score": 0.40895405411720276
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 651,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4236077666282654
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 652,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2517208158969879
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 653,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2506997287273407
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 654,
+      "y": 0,
+      "pred": 0,
+      "score": 0.42697036266326904
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 655,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2987634837627411
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 656,
+      "y": 0,
+      "pred": 0,
+      "score": 0.420862078666687
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 657,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37244802713394165
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 658,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3811580240726471
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 659,
+      "y": 0,
+      "pred": 0,
+      "score": 0.31985974311828613
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 660,
+      "y": 0,
+      "pred": 0,
+      "score": 0.43781375885009766
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 661,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5270208716392517
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 662,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6589186787605286
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 663,
+      "y": 1,
+      "pred": 0,
+      "score": 0.49602699279785156
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 664,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3703363835811615
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 665,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6394092440605164
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 666,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5460759401321411
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 667,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5140772461891174
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 668,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6492122411727905
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 669,
+      "y": 1,
+      "pred": 0,
+      "score": 0.376868337392807
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 670,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5140772461891174
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 671,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6783909201622009
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 672,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4452272355556488
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 673,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6250252723693848
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 674,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5342792868614197
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 675,
+      "y": 0,
+      "pred": 0,
+      "score": 0.43615466356277466
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 676,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3828562796115875
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 677,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4661049246788025
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 678,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39070165157318115
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 679,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3722078204154968
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 680,
+      "y": 1,
+      "pred": 1,
+      "score": 0.506478488445282
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 681,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3703363835811615
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 682,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2837081253528595
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 683,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5460902452468872
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 684,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3784569203853607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 685,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32530152797698975
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 686,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32963356375694275
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 687,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3381469249725342
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 688,
+      "y": 0,
+      "pred": 0,
+      "score": 0.34014907479286194
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 689,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38638433814048767
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 690,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26450371742248535
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 691,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32506200671195984
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 692,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28938889503479004
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 693,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 694,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26825204491615295
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 695,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3239980638027191
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 696,
+      "y": 0,
+      "pred": 0,
+      "score": 0.40907031297683716
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 697,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2653104364871979
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 698,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3355499505996704
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 699,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2653104364871979
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 700,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41162770986557007
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 701,
+      "y": 0,
+      "pred": 0,
+      "score": 0.34697961807250977
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 702,
+      "y": 0,
+      "pred": 0,
+      "score": 0.40429478883743286
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 703,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5624702572822571
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 704,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4006398022174835
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 705,
+      "y": 0,
+      "pred": 0,
+      "score": 0.42697036266326904
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 706,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4186980128288269
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 707,
+      "y": 0,
+      "pred": 0,
+      "score": 0.44023895263671875
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 708,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38638433814048767
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 709,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41162770986557007
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 710,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6743252873420715
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 711,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5694011449813843
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 712,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2921830117702484
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 713,
+      "y": 0,
+      "pred": 0,
+      "score": 0.40040791034698486
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 714,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4260139465332031
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 715,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3355499505996704
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 716,
+      "y": 0,
+      "pred": 0,
+      "score": 0.27706223726272583
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 717,
+      "y": 0,
+      "pred": 0,
+      "score": 0.44465506076812744
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 718,
+      "y": 0,
+      "pred": 1,
+      "score": 0.55451899766922
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 719,
+      "y": 0,
+      "pred": 0,
+      "score": 0.376868337392807
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 720,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5791254043579102
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 721,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28393787145614624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 722,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3005524277687073
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 723,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3318147659301758
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 724,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2520976960659027
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 725,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2517208158969879
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 726,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2661031186580658
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 727,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28938889503479004
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 728,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28393787145614624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 729,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2419881373643875
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 730,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38638433814048767
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 731,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2921830117702484
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 732,
+      "y": 0,
+      "pred": 0,
+      "score": 0.29938018321990967
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 733,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3917278051376343
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 734,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4132553040981293
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 735,
+      "y": 0,
+      "pred": 0,
+      "score": 0.371323823928833
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 736,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39132580161094666
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 737,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3775612711906433
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 738,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3884906470775604
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 739,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3224738538265228
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 740,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26356062293052673
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 741,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3195682168006897
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 742,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 743,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26240766048431396
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 744,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2422580122947693
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 745,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3193550705909729
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 746,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38406962156295776
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 747,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24184197187423706
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 748,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 749,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25301089882850647
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 750,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38859930634498596
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 751,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26340046525001526
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 752,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41538530588150024
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 753,
+      "y": 0,
+      "pred": 0,
+      "score": 0.40895405411720276
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 754,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5242243409156799
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 755,
+      "y": 0,
+      "pred": 0,
+      "score": 0.34014907479286194
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 756,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6396174430847168
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 757,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26847708225250244
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 758,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2966817319393158
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 759,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41162770986557007
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 760,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26847708225250244
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 761,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 762,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5663982033729553
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 763,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3355499505996704
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 764,
+      "y": 0,
+      "pred": 0,
+      "score": 0.27991095185279846
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 765,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25301089882850647
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 766,
+      "y": 0,
+      "pred": 0,
+      "score": 0.40895405411720276
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 767,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 768,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2422580122947693
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 769,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3784569203853607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 770,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 771,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26240766048431396
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 772,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3381469249725342
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 773,
+      "y": 0,
+      "pred": 0,
+      "score": 0.34697961807250977
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 774,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3355499505996704
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 775,
+      "y": 0,
+      "pred": 1,
+      "score": 0.532069742679596
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 776,
+      "y": 0,
+      "pred": 0,
+      "score": 0.371323823928833
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 777,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25301089882850647
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 778,
+      "y": 0,
+      "pred": 1,
+      "score": 0.522111713886261
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 779,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6570698618888855
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 780,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5133363008499146
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 781,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4456981420516968
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 782,
+      "y": 0,
+      "pred": 0,
+      "score": 0.44180983304977417
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 783,
+      "y": 0,
+      "pred": 0,
+      "score": 0.48751169443130493
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 784,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5428907871246338
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 785,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5367258787155151
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 786,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3241175413131714
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 787,
+      "y": 0,
+      "pred": 0,
+      "score": 0.460805743932724
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 788,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3636774718761444
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 789,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 790,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2422580122947693
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 791,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 792,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 793,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 794,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38150691986083984
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 795,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 796,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 797,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26240766048431396
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 798,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 799,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 800,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 801,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 802,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3730144798755646
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 803,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3848445415496826
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 804,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3224738538265228
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 805,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 806,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26825204491615295
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 807,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 808,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3636774718761444
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 809,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33437812328338623
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 810,
+      "y": 0,
+      "pred": 0,
+      "score": 0.26450371742248535
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 811,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3811580240726471
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 812,
+      "y": 0,
+      "pred": 0,
+      "score": 0.245069682598114
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 813,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3239980638027191
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 814,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6024399995803833
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 815,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4397008717060089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 816,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5367258787155151
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 817,
+      "y": 0,
+      "pred": 0,
+      "score": 0.27706223726272583
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 818,
+      "y": 0,
+      "pred": 0,
+      "score": 0.49193862080574036
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 819,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6905621290206909
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 820,
+      "y": 0,
+      "pred": 1,
+      "score": 0.705102801322937
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 821,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2835412323474884
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 822,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38638433814048767
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 823,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4452272355556488
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 824,
+      "y": 1,
+      "pred": 0,
+      "score": 0.4715614318847656
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 825,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3636774718761444
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 826,
+      "y": 0,
+      "pred": 0,
+      "score": 0.27849888801574707
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 827,
+      "y": 1,
+      "pred": 0,
+      "score": 0.44407910108566284
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 828,
+      "y": 0,
+      "pred": 1,
+      "score": 0.561410665512085
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 829,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3780134916305542
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 830,
+      "y": 0,
+      "pred": 1,
+      "score": 0.51907879114151
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 831,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4260139465332031
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 832,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3811580240726471
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 833,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3295987546443939
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 834,
+      "y": 0,
+      "pred": 1,
+      "score": 0.51907879114151
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 835,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38150691986083984
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 836,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 837,
+      "y": 1,
+      "pred": 0,
+      "score": 0.33437812328338623
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 838,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 839,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2656679153442383
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 840,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33437812328338623
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 841,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2517208158969879
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 842,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3292286694049835
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 843,
+      "y": 0,
+      "pred": 0,
+      "score": 0.43636828660964966
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 844,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3910486400127411
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 845,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33506327867507935
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 846,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3704472780227661
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 847,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3773159086704254
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 848,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3193550705909729
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 849,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5590053200721741
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 850,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4399942457675934
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 851,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 852,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 853,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 854,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 855,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2422580122947693
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 856,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 857,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24184197187423706
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 858,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24156787991523743
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 859,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2660106122493744
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 860,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 861,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 862,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25301089882850647
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 863,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2423338145017624
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 864,
+      "y": 1,
+      "pred": 0,
+      "score": 0.25301089882850647
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "row": 865,
+      "y": 0,
+      "pred": 0,
+      "score": 0.24136817455291748
+    }
+  ],
+  "search": [
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 0,
+      "pid": 0,
+      "k": 2,
+      "params": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "learning_rate": null,
+        "subsample": null,
+        "colsample_bytree": null,
+        "reg_lambda": null
+      },
+      "auc": 0.5895604576734118,
+      "ap": 0.23180531281081213,
+      "f1": 0.14673998987892642,
+      "recall": 0.10212717243772844,
+      "precision": 0.26654251012145747,
+      "accuracy": 0.8135906826650976,
+      "inner_metrics": [
+        {
+          "auc": 0.6965150804813252,
+          "ap": 0.31682931247180307,
+          "f1": 0.21153846153846154,
+          "recall": 0.13924050632911392,
+          "precision": 0.44,
+          "accuracy": 0.8305785123966942
+        },
+        {
+          "auc": 0.6109367455335586,
+          "ap": 0.2389886440065687,
+          "f1": 0.18867924528301888,
+          "recall": 0.13157894736842105,
+          "precision": 0.3333333333333333,
+          "accuracy": 0.83203125
+        },
+        {
+          "auc": 0.6360803716433131,
+          "ap": 0.30981397994586507,
+          "f1": 0.19834710743801653,
+          "recall": 0.14457831325301204,
+          "precision": 0.3157894736842105,
+          "accuracy": 0.7587064676616916
+        },
+        {
+          "auc": 0.4931198559670782,
+          "ap": 0.06981731640360953,
+          "f1": 0.05405405405405406,
+          "recall": 0.041666666666666664,
+          "precision": 0.07692307692307693,
+          "accuracy": 0.8994252873563219
+        },
+        {
+          "auc": 0.5111502347417841,
+          "ap": 0.22357731122621416,
+          "f1": 0.08108108108108109,
+          "recall": 0.05357142857142857,
+          "precision": 0.16666666666666666,
+          "accuracy": 0.7472118959107806
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 1,
+      "pid": 56,
+      "k": 2,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.5876327342406151,
+      "ap": 0.2419142921480925,
+      "f1": 0.2845197642614056,
+      "recall": 0.5260103801519966,
+      "precision": 0.20062693496827383,
+      "accuracy": 0.5807753959924976,
+      "inner_metrics": [
+        {
+          "auc": 0.6824660103141116,
+          "ap": 0.2950663093788818,
+          "f1": 0.3346938775510204,
+          "recall": 0.5189873417721519,
+          "precision": 0.2469879518072289,
+          "accuracy": 0.6632231404958677
+        },
+        {
+          "auc": 0.5883631096088846,
+          "ap": 0.23538398568059496,
+          "f1": 0.26595744680851063,
+          "recall": 0.6578947368421053,
+          "precision": 0.16666666666666666,
+          "accuracy": 0.4609375
+        },
+        {
+          "auc": 0.6173660157872871,
+          "ap": 0.30575030317325447,
+          "f1": 0.4017094017094017,
+          "recall": 0.5662650602409639,
+          "precision": 0.31125827814569534,
+          "accuracy": 0.6517412935323383
+        },
+        {
+          "auc": 0.5190329218106996,
+          "ap": 0.11392181693342848,
+          "f1": 0.125,
+          "recall": 0.3333333333333333,
+          "precision": 0.07692307692307693,
+          "accuracy": 0.6781609195402298
+        },
+        {
+          "auc": 0.5309356136820926,
+          "ap": 0.25944904557430293,
+          "f1": 0.29523809523809524,
+          "recall": 0.5535714285714286,
+          "precision": 0.2012987012987013,
+          "accuracy": 0.44981412639405205
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 2,
+      "pid": 2,
+      "k": 2,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6287831464253959,
+      "ap": 0.26738989913602407,
+      "f1": 0.321105906451175,
+      "recall": 0.6253326621418577,
+      "precision": 0.22358075169746255,
+      "accuracy": 0.5848128462447983,
+      "inner_metrics": [
+        {
+          "auc": 0.729457727769964,
+          "ap": 0.33265703926119256,
+          "f1": 0.38738738738738737,
+          "recall": 0.5443037974683544,
+          "precision": 0.3006993006993007,
+          "accuracy": 0.71900826446281
+        },
+        {
+          "auc": 0.6064099468855625,
+          "ap": 0.25941969725717867,
+          "f1": 0.30303030303030304,
+          "recall": 0.7894736842105263,
+          "precision": 0.1875,
+          "accuracy": 0.4609375
+        },
+        {
+          "auc": 0.6688635419420629,
+          "ap": 0.34336119757292777,
+          "f1": 0.3968253968253968,
+          "recall": 0.6024096385542169,
+          "precision": 0.2958579881656805,
+          "accuracy": 0.6218905472636815
+        },
+        {
+          "auc": 0.5679655349794239,
+          "ap": 0.12053075842575965,
+          "f1": 0.16176470588235295,
+          "recall": 0.4583333333333333,
+          "precision": 0.09821428571428571,
+          "accuracy": 0.6724137931034483
+        },
+        {
+          "auc": 0.5712189805499664,
+          "ap": 0.28098080316306157,
+          "f1": 0.3565217391304348,
+          "recall": 0.7321428571428571,
+          "precision": 0.23563218390804597,
+          "accuracy": 0.44981412639405205
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 3,
+      "pid": 54,
+      "k": 5,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 10,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6340606404985051,
+      "ap": 0.29652068042359786,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8409455483819,
+      "inner_metrics": [
+        {
+          "auc": 0.7491326769807783,
+          "ap": 0.3400668459247617,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8367768595041323
+        },
+        {
+          "auc": 0.6554804442298406,
+          "ap": 0.343631106723228,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.7159610227744836,
+          "ap": 0.40492611492829256,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.7935323383084577
+        },
+        {
+          "auc": 0.5072659465020576,
+          "ap": 0.10438033659009079,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9310344827586207
+        },
+        {
+          "auc": 0.5424631120053656,
+          "ap": 0.2895989979516163,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.79182156133829
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "ZN_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "PB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 4,
+      "pid": 55,
+      "k": 5,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 10,
+        "n_estimators": 100,
+        "max_depth": 5,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6252129201052392,
+      "ap": 0.2863807613250178,
+      "f1": 0.29959001589889306,
+      "recall": 0.4522243920002844,
+      "precision": 0.23706979969129974,
+      "accuracy": 0.6604896202819284,
+      "inner_metrics": [
+        {
+          "auc": 0.7428035630567277,
+          "ap": 0.3482333604928587,
+          "f1": 0.375,
+          "recall": 0.379746835443038,
+          "precision": 0.37037037037037035,
+          "accuracy": 0.7933884297520661
+        },
+        {
+          "auc": 0.6536697247706422,
+          "ap": 0.35247534416055337,
+          "f1": 0.2781456953642384,
+          "recall": 0.5526315789473685,
+          "precision": 0.18584070796460178,
+          "accuracy": 0.57421875
+        },
+        {
+          "auc": 0.7096725459833062,
+          "ap": 0.34115076181012505,
+          "f1": 0.44155844155844154,
+          "recall": 0.6144578313253012,
+          "precision": 0.34459459459459457,
+          "accuracy": 0.6791044776119403
+        },
+        {
+          "auc": 0.505079732510288,
+          "ap": 0.10749018838341118,
+          "f1": 0.1111111111111111,
+          "recall": 0.25,
+          "precision": 0.07142857142857142,
+          "accuracy": 0.7241379310344828
+        },
+        {
+          "auc": 0.5148390342052314,
+          "ap": 0.2825541517781405,
+          "f1": 0.29213483146067415,
+          "recall": 0.4642857142857143,
+          "precision": 0.21311475409836064,
+          "accuracy": 0.5315985130111525
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "ZN_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "PB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 5,
+      "pid": 56,
+      "k": 7,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 0.1,
+        "n_estimators": 500,
+        "max_depth": 5,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.5888307221056566,
+      "ap": 0.24213592965903205,
+      "f1": 0.30070164897751106,
+      "recall": 0.5617220380522757,
+      "precision": 0.21031292184517988,
+      "accuracy": 0.5874112414208883,
+      "inner_metrics": [
+        {
+          "auc": 0.5585247694952337,
+          "ap": 0.2364577344771422,
+          "f1": 0.3162393162393162,
+          "recall": 0.46835443037974683,
+          "precision": 0.23870967741935484,
+          "accuracy": 0.6694214876033058
+        },
+        {
+          "auc": 0.6018831482375664,
+          "ap": 0.19095503489953242,
+          "f1": 0.3076923076923077,
+          "recall": 0.7368421052631579,
+          "precision": 0.19444444444444445,
+          "accuracy": 0.5078125
+        },
+        {
+          "auc": 0.7174906522642294,
+          "ap": 0.390623780997849,
+          "f1": 0.44015444015444016,
+          "recall": 0.6867469879518072,
+          "precision": 0.32386363636363635,
+          "accuracy": 0.6393034825870647
+        },
+        {
+          "auc": 0.5048868312757202,
+          "ap": 0.10592142029618729,
+          "f1": 0.0945945945945946,
+          "recall": 0.2916666666666667,
+          "precision": 0.056451612903225805,
+          "accuracy": 0.6149425287356322
+        },
+        {
+          "auc": 0.5613682092555332,
+          "ap": 0.28672167762444944,
+          "f1": 0.3448275862068966,
+          "recall": 0.625,
+          "precision": 0.23809523809523808,
+          "accuracy": 0.5055762081784386
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CA_PCT",
+          "PB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 6,
+      "pid": 38,
+      "k": 2,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 10,
+        "n_estimators": 200,
+        "max_depth": 7,
+        "learning_rate": 0.01,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6531463540915533,
+      "ap": 0.2767231693141431,
+      "f1": 0.33164133314810884,
+      "recall": 0.6370863390747725,
+      "precision": 0.23203399870353403,
+      "accuracy": 0.5937749358544614,
+      "inner_metrics": [
+        {
+          "auc": 0.7341459603062979,
+          "ap": 0.3606071056931319,
+          "f1": 0.40707964601769914,
+          "recall": 0.5822784810126582,
+          "precision": 0.3129251700680272,
+          "accuracy": 0.7231404958677686
+        },
+        {
+          "auc": 0.6718372766779334,
+          "ap": 0.2951275350594192,
+          "f1": 0.30392156862745096,
+          "recall": 0.8157894736842105,
+          "precision": 0.18674698795180722,
+          "accuracy": 0.4453125
+        },
+        {
+          "auc": 0.7117687049136987,
+          "ap": 0.36817245411419575,
+          "f1": 0.4274193548387097,
+          "recall": 0.6385542168674698,
+          "precision": 0.3212121212121212,
+          "accuracy": 0.6467661691542289
+        },
+        {
+          "auc": 0.5770961934156378,
+          "ap": 0.08324548291635425,
+          "f1": 0.14705882352941177,
+          "recall": 0.4166666666666667,
+          "precision": 0.08928571428571429,
+          "accuracy": 0.6666666666666666
+        },
+        {
+          "auc": 0.5708836351441986,
+          "ap": 0.2764632687876145,
+          "f1": 0.37272727272727274,
+          "recall": 0.7321428571428571,
+          "precision": 0.25,
+          "accuracy": 0.48698884758364314
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 7,
+      "pid": 9,
+      "k": 5,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 5,
+        "learning_rate": 0.3,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.5476511451835401,
+      "ap": 0.20876710469006535,
+      "f1": 0.1361468417296614,
+      "recall": 0.11232010940879726,
+      "precision": 0.19108012751629772,
+      "accuracy": 0.7739382456169347,
+      "inner_metrics": [
+        {
+          "auc": 0.661978434130333,
+          "ap": 0.261947343909879,
+          "f1": 0.17857142857142858,
+          "recall": 0.12658227848101267,
+          "precision": 0.30303030303030304,
+          "accuracy": 0.8099173553719008
+        },
+        {
+          "auc": 0.504707870593916,
+          "ap": 0.14781300986640525,
+          "f1": 0.05714285714285714,
+          "recall": 0.05263157894736842,
+          "precision": 0.0625,
+          "accuracy": 0.7421875
+        },
+        {
+          "auc": 0.6171771726404048,
+          "ap": 0.32524102427429336,
+          "f1": 0.1724137931034483,
+          "recall": 0.12048192771084337,
+          "precision": 0.30303030303030304,
+          "accuracy": 0.7611940298507462
+        },
+        {
+          "auc": 0.4564043209876543,
+          "ap": 0.09285226802354024,
+          "f1": 0.0784313725490196,
+          "recall": 0.08333333333333333,
+          "precision": 0.07407407407407407,
+          "accuracy": 0.8649425287356322
+        },
+        {
+          "auc": 0.49798792756539234,
+          "ap": 0.21598187737620875,
+          "f1": 0.1941747572815534,
+          "recall": 0.17857142857142858,
+          "precision": 0.2127659574468085,
+          "accuracy": 0.6914498141263941
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "ZN_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "PB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 8,
+      "pid": 47,
+      "k": 7,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 7,
+        "learning_rate": 0.3,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.5940866206609183,
+      "ap": 0.2362633276459479,
+      "f1": 0.2953911542760015,
+      "recall": 0.541350430751272,
+      "precision": 0.20872600111905343,
+      "accuracy": 0.5935272595196234,
+      "inner_metrics": [
+        {
+          "auc": 0.5684325675886858,
+          "ap": 0.23557135902792295,
+          "f1": 0.288135593220339,
+          "recall": 0.43037974683544306,
+          "precision": 0.21656050955414013,
+          "accuracy": 0.6528925619834711
+        },
+        {
+          "auc": 0.6053838725253501,
+          "ap": 0.22260361515131669,
+          "f1": 0.2696629213483146,
+          "recall": 0.631578947368421,
+          "precision": 0.17142857142857143,
+          "accuracy": 0.4921875
+        },
+        {
+          "auc": 0.7040072515768403,
+          "ap": 0.385872256378755,
+          "f1": 0.4489795918367347,
+          "recall": 0.6626506024096386,
+          "precision": 0.3395061728395062,
+          "accuracy": 0.664179104477612
+        },
+        {
+          "auc": 0.5232767489711934,
+          "ap": 0.08880179288000166,
+          "f1": 0.125,
+          "recall": 0.375,
+          "precision": 0.075,
+          "accuracy": 0.6379310344827587
+        },
+        {
+          "auc": 0.5693326626425218,
+          "ap": 0.24846761479174315,
+          "f1": 0.34517766497461927,
+          "recall": 0.6071428571428571,
+          "precision": 0.24113475177304963,
+          "accuracy": 0.5204460966542751
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CA_PCT",
+          "PB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 9,
+      "pid": 9,
+      "k": 3,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 0.1,
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6015777985518804,
+      "ap": 0.2348607143856008,
+      "f1": 0.13806290947894456,
+      "recall": 0.09372826797816565,
+      "precision": 0.2743318250377074,
+      "accuracy": 0.818880567183587,
+      "inner_metrics": [
+        {
+          "auc": 0.719049851539303,
+          "ap": 0.3120236877229521,
+          "f1": 0.15384615384615385,
+          "recall": 0.10126582278481013,
+          "precision": 0.32,
+          "accuracy": 0.8181818181818182
+        },
+        {
+          "auc": 0.5918638338966683,
+          "ap": 0.20843933491022465,
+          "f1": 0.21818181818181817,
+          "recall": 0.15789473684210525,
+          "precision": 0.35294117647058826,
+          "accuracy": 0.83203125
+        },
+        {
+          "auc": 0.6577784492200778,
+          "ap": 0.3081369377033401,
+          "f1": 0.14678899082568808,
+          "recall": 0.0963855421686747,
+          "precision": 0.3076923076923077,
+          "accuracy": 0.7686567164179104
+        },
+        {
+          "auc": 0.5153034979423868,
+          "ap": 0.097366462937319,
+          "f1": 0.05555555555555555,
+          "recall": 0.041666666666666664,
+          "precision": 0.08333333333333333,
+          "accuracy": 0.9022988505747126
+        },
+        {
+          "auc": 0.5238933601609659,
+          "ap": 0.2483371486541681,
+          "f1": 0.11594202898550725,
+          "recall": 0.07142857142857142,
+          "precision": 0.3076923076923077,
+          "accuracy": 0.7732342007434945
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "ZN_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 10,
+      "pid": 55,
+      "k": 2,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 0.1,
+        "n_estimators": 500,
+        "max_depth": 2,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6522125206687177,
+      "ap": 0.29452340164894447,
+      "f1": 0.3203458748253186,
+      "recall": 0.6254091936414163,
+      "precision": 0.2237144022932461,
+      "accuracy": 0.5862208550534925,
+      "inner_metrics": [
+        {
+          "auc": 0.7250664166275981,
+          "ap": 0.3291089350645055,
+          "f1": 0.3853211009174312,
+          "recall": 0.5316455696202531,
+          "precision": 0.302158273381295,
+          "accuracy": 0.7231404958677686
+        },
+        {
+          "auc": 0.6801665861902463,
+          "ap": 0.3655116645154848,
+          "f1": 0.3055555555555556,
+          "recall": 0.868421052631579,
+          "precision": 0.1853932584269663,
+          "accuracy": 0.4140625
+        },
+        {
+          "auc": 0.6889753370850171,
+          "ap": 0.3527310646579924,
+          "f1": 0.3790322580645161,
+          "recall": 0.5662650602409639,
+          "precision": 0.28484848484848485,
+          "accuracy": 0.6169154228855721
+        },
+        {
+          "auc": 0.5634002057613169,
+          "ap": 0.10338422593751868,
+          "f1": 0.14754098360655737,
+          "recall": 0.375,
+          "precision": 0.09183673469387756,
+          "accuracy": 0.7011494252873564
+        },
+        {
+          "auc": 0.6034540576794097,
+          "ap": 0.3218811180692208,
+          "f1": 0.38427947598253276,
+          "recall": 0.7857142857142857,
+          "precision": 0.2543352601156069,
+          "accuracy": 0.4758364312267658
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 11,
+      "pid": 56,
+      "k": 2,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 10,
+        "n_estimators": 100,
+        "max_depth": 7,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6490545361677658,
+      "ap": 0.2853540516380007,
+      "f1": 0.32483856203907735,
+      "recall": 0.6631848226636441,
+      "precision": 0.22253894875917551,
+      "accuracy": 0.562085519431085,
+      "inner_metrics": [
+        {
+          "auc": 0.7277074542897327,
+          "ap": 0.3369223200775599,
+          "f1": 0.3891402714932127,
+          "recall": 0.5443037974683544,
+          "precision": 0.3028169014084507,
+          "accuracy": 0.7210743801652892
+        },
+        {
+          "auc": 0.638157894736842,
+          "ap": 0.3363956297276648,
+          "f1": 0.2857142857142857,
+          "recall": 0.7631578947368421,
+          "precision": 0.17575757575757575,
+          "accuracy": 0.43359375
+        },
+        {
+          "auc": 0.7006269592476488,
+          "ap": 0.35237217433964635,
+          "f1": 0.4306569343065693,
+          "recall": 0.7108433734939759,
+          "precision": 0.3089005235602094,
+          "accuracy": 0.6119402985074627
+        },
+        {
+          "auc": 0.574781378600823,
+          "ap": 0.10038498520524017,
+          "f1": 0.15714285714285714,
+          "recall": 0.4583333333333333,
+          "precision": 0.09482758620689655,
+          "accuracy": 0.6609195402298851
+        },
+        {
+          "auc": 0.6039989939637828,
+          "ap": 0.3006951488398924,
+          "f1": 0.36153846153846153,
+          "recall": 0.8392857142857143,
+          "precision": 0.23039215686274508,
+          "accuracy": 0.3828996282527881
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 12,
+      "pid": 19,
+      "k": 2,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 0.1,
+        "n_estimators": 200,
+        "max_depth": 7,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.5768735402225971,
+      "ap": 0.2229588847519318,
+      "f1": 0.2317209922683488,
+      "recall": 0.2511601177719348,
+      "precision": 0.21700191957684728,
+      "accuracy": 0.7450107026232223,
+      "inner_metrics": [
+        {
+          "auc": 0.6448038756055634,
+          "ap": 0.2530841454471145,
+          "f1": 0.25165562913907286,
+          "recall": 0.24050632911392406,
+          "precision": 0.2638888888888889,
+          "accuracy": 0.7665289256198347
+        },
+        {
+          "auc": 0.6399686141960406,
+          "ap": 0.26444440211005177,
+          "f1": 0.3146067415730337,
+          "recall": 0.3684210526315789,
+          "precision": 0.27450980392156865,
+          "accuracy": 0.76171875
+        },
+        {
+          "auc": 0.6228613513615591,
+          "ap": 0.32164411007216975,
+          "f1": 0.3146067415730337,
+          "recall": 0.3373493975903614,
+          "precision": 0.29473684210526313,
+          "accuracy": 0.6965174129353234
+        },
+        {
+          "auc": 0.4753086419753086,
+          "ap": 0.07296571780388654,
+          "f1": 0.03773584905660377,
+          "recall": 0.041666666666666664,
+          "precision": 0.034482758620689655,
+          "accuracy": 0.853448275862069
+        },
+        {
+          "auc": 0.5014252179745138,
+          "ap": 0.20265604832643647,
+          "f1": 0.24,
+          "recall": 0.26785714285714285,
+          "precision": 0.21739130434782608,
+          "accuracy": 0.6468401486988847
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 13,
+      "pid": 28,
+      "k": 7,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 1,
+        "n_estimators": 100,
+        "max_depth": 7,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.5819703999334136,
+      "ap": 0.24358673134695277,
+      "f1": 0.21119300764017054,
+      "recall": 0.18293271114342208,
+      "precision": 0.2686715852096758,
+      "accuracy": 0.7883787423801293,
+      "inner_metrics": [
+        {
+          "auc": 0.6436005625879043,
+          "ap": 0.270665863317907,
+          "f1": 0.26548672566371684,
+          "recall": 0.189873417721519,
+          "precision": 0.4411764705882353,
+          "accuracy": 0.8285123966942148
+        },
+        {
+          "auc": 0.6133510381458233,
+          "ap": 0.24558933504452304,
+          "f1": 0.25,
+          "recall": 0.2631578947368421,
+          "precision": 0.23809523809523808,
+          "accuracy": 0.765625
+        },
+        {
+          "auc": 0.6970200551421989,
+          "ap": 0.3738107760098921,
+          "f1": 0.3194444444444444,
+          "recall": 0.27710843373493976,
+          "precision": 0.3770491803278688,
+          "accuracy": 0.7562189054726368
+        },
+        {
+          "auc": 0.404320987654321,
+          "ap": 0.06236245948634378,
+          "f1": 0.0392156862745098,
+          "recall": 0.041666666666666664,
+          "precision": 0.037037037037037035,
+          "accuracy": 0.8591954022988506
+        },
+        {
+          "auc": 0.5515593561368208,
+          "ap": 0.26550522287609785,
+          "f1": 0.18181818181818182,
+          "recall": 0.14285714285714285,
+          "precision": 0.25,
+          "accuracy": 0.7323420074349443
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CA_PCT",
+          "PB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 14,
+      "pid": 19,
+      "k": 2,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 10,
+        "n_estimators": 500,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6516761407827063,
+      "ap": 0.30057130336286103,
+      "f1": 0.3260801824419278,
+      "recall": 0.446681242912069,
+      "precision": 0.2613294296248102,
+      "accuracy": 0.7150107931038463,
+      "inner_metrics": [
+        {
+          "auc": 0.7200031254883574,
+          "ap": 0.3090418380685779,
+          "f1": 0.3783783783783784,
+          "recall": 0.4430379746835443,
+          "precision": 0.330188679245283,
+          "accuracy": 0.762396694214876
+        },
+        {
+          "auc": 0.7066634476098503,
+          "ap": 0.3862974314844376,
+          "f1": 0.328125,
+          "recall": 0.5526315789473685,
+          "precision": 0.23333333333333334,
+          "accuracy": 0.6640625
+        },
+        {
+          "auc": 0.6862748800846017,
+          "ap": 0.351122549657777,
+          "f1": 0.39195979899497485,
+          "recall": 0.46987951807228917,
+          "precision": 0.33620689655172414,
+          "accuracy": 0.6990049751243781
+        },
+        {
+          "auc": 0.5693158436213992,
+          "ap": 0.13673888566431108,
+          "f1": 0.17391304347826086,
+          "recall": 0.25,
+          "precision": 0.13333333333333333,
+          "accuracy": 0.8362068965517241
+        },
+        {
+          "auc": 0.5761234071093226,
+          "ap": 0.3196558119392017,
+          "f1": 0.35802469135802467,
+          "recall": 0.5178571428571429,
+          "precision": 0.27358490566037735,
+          "accuracy": 0.6133828996282528
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 15,
+      "pid": 37,
+      "k": 3,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 1,
+        "n_estimators": 200,
+        "max_depth": 7,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6292865260114342,
+      "ap": 0.28545649620316116,
+      "f1": 0.2959966556903592,
+      "recall": 0.3576066424257991,
+      "precision": 0.25576042853410974,
+      "accuracy": 0.7425872144559096,
+      "inner_metrics": [
+        {
+          "auc": 0.7499609313955306,
+          "ap": 0.34421820266623965,
+          "f1": 0.34782608695652173,
+          "recall": 0.35443037974683544,
+          "precision": 0.34146341463414637,
+          "accuracy": 0.7830578512396694
+        },
+        {
+          "auc": 0.6207146306132303,
+          "ap": 0.26546245346356234,
+          "f1": 0.31683168316831684,
+          "recall": 0.42105263157894735,
+          "precision": 0.25396825396825395,
+          "accuracy": 0.73046875
+        },
+        {
+          "auc": 0.7081240321788722,
+          "ap": 0.39831016910614425,
+          "f1": 0.4339622641509434,
+          "recall": 0.5542168674698795,
+          "precision": 0.35658914728682173,
+          "accuracy": 0.7014925373134329
+        },
+        {
+          "auc": 0.48476080246913583,
+          "ap": 0.0765566138461926,
+          "f1": 0.06557377049180328,
+          "recall": 0.08333333333333333,
+          "precision": 0.05405405405405406,
+          "accuracy": 0.8362068965517241
+        },
+        {
+          "auc": 0.5828722334004024,
+          "ap": 0.3427350419336671,
+          "f1": 0.3157894736842105,
+          "recall": 0.375,
+          "precision": 0.2727272727272727,
+          "accuracy": 0.6617100371747212
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "ZN_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 16,
+      "pid": 19,
+      "k": 5,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 0.1,
+        "n_estimators": 100,
+        "max_depth": 7,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.5680089330998536,
+      "ap": 0.22894527041825458,
+      "f1": 0.1878770754678683,
+      "recall": 0.1752543723958363,
+      "precision": 0.22384826297869775,
+      "accuracy": 0.7683779846453612,
+      "inner_metrics": [
+        {
+          "auc": 0.640725113298953,
+          "ap": 0.24898224691858245,
+          "f1": 0.1523809523809524,
+          "recall": 0.10126582278481013,
+          "precision": 0.3076923076923077,
+          "accuracy": 0.8161157024793388
+        },
+        {
+          "auc": 0.5451472718493482,
+          "ap": 0.20685858519491246,
+          "f1": 0.16,
+          "recall": 0.15789473684210525,
+          "precision": 0.16216216216216217,
+          "accuracy": 0.75390625
+        },
+        {
+          "auc": 0.6862937643992899,
+          "ap": 0.34145614267940644,
+          "f1": 0.34782608695652173,
+          "recall": 0.3373493975903614,
+          "precision": 0.358974358974359,
+          "accuracy": 0.7388059701492538
+        },
+        {
+          "auc": 0.45588991769547327,
+          "ap": 0.07501825825982229,
+          "f1": 0.06349206349206349,
+          "recall": 0.08333333333333333,
+          "precision": 0.05128205128205128,
+          "accuracy": 0.8304597701149425
+        },
+        {
+          "auc": 0.5119885982562039,
+          "ap": 0.2724111190385493,
+          "f1": 0.21568627450980393,
+          "recall": 0.19642857142857142,
+          "precision": 0.2391304347826087,
+          "accuracy": 0.7026022304832714
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "ZN_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "PB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 17,
+      "pid": 55,
+      "k": 3,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 10,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6367689622424453,
+      "ap": 0.2760099491482127,
+      "f1": 0.32685844616002346,
+      "recall": 0.5535921357458005,
+      "precision": 0.23895102009437302,
+      "accuracy": 0.638362320431436,
+      "inner_metrics": [
+        {
+          "auc": 0.7566338490389123,
+          "ap": 0.3493801514459812,
+          "f1": 0.41,
+          "recall": 0.5189873417721519,
+          "precision": 0.33884297520661155,
+          "accuracy": 0.756198347107438
+        },
+        {
+          "auc": 0.61715354901014,
+          "ap": 0.27490572435448024,
+          "f1": 0.28901734104046245,
+          "recall": 0.6578947368421053,
+          "precision": 0.18518518518518517,
+          "accuracy": 0.51953125
+        },
+        {
+          "auc": 0.7142236658231673,
+          "ap": 0.3812023142036437,
+          "f1": 0.4426229508196721,
+          "recall": 0.6506024096385542,
+          "precision": 0.33540372670807456,
+          "accuracy": 0.6616915422885572
+        },
+        {
+          "auc": 0.5496399176954733,
+          "ap": 0.11334806058075952,
+          "f1": 0.1509433962264151,
+          "recall": 0.3333333333333333,
+          "precision": 0.0975609756097561,
+          "accuracy": 0.7413793103448276
+        },
+        {
+          "auc": 0.5461938296445338,
+          "ap": 0.26121349515619885,
+          "f1": 0.3417085427135678,
+          "recall": 0.6071428571428571,
+          "precision": 0.23776223776223776,
+          "accuracy": 0.5130111524163569
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "ZN_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 18,
+      "pid": 20,
+      "k": 3,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 0.1,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.633200543046087,
+      "ap": 0.2801525465913372,
+      "f1": 0.3165627597197308,
+      "recall": 0.6261174707395301,
+      "precision": 0.21903609558689321,
+      "accuracy": 0.5619788734922169,
+      "inner_metrics": [
+        {
+          "auc": 0.7338646663541178,
+          "ap": 0.3657431757956455,
+          "f1": 0.39111111111111113,
+          "recall": 0.5569620253164557,
+          "precision": 0.3013698630136986,
+          "accuracy": 0.7169421487603306
+        },
+        {
+          "auc": 0.5706180589087397,
+          "ap": 0.22081399862327641,
+          "f1": 0.26,
+          "recall": 0.6842105263157895,
+          "precision": 0.16049382716049382,
+          "accuracy": 0.421875
+        },
+        {
+          "auc": 0.7157910639422895,
+          "ap": 0.3633585333287838,
+          "f1": 0.44360902255639095,
+          "recall": 0.7108433734939759,
+          "precision": 0.3224043715846995,
+          "accuracy": 0.6318407960199005
+        },
+        {
+          "auc": 0.5530478395061729,
+          "ap": 0.12940750992381034,
+          "f1": 0.11464968152866242,
+          "recall": 0.375,
+          "precision": 0.06766917293233082,
+          "accuracy": 0.6005747126436781
+        },
+        {
+          "auc": 0.5926810865191148,
+          "ap": 0.32143951528516995,
+          "f1": 0.37344398340248963,
+          "recall": 0.8035714285714286,
+          "precision": 0.24324324324324326,
+          "accuracy": 0.43866171003717475
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "ZN_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 19,
+      "pid": 63,
+      "k": 5,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 100,
+        "max_depth": 7,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.5911085207432905,
+      "ap": 0.2383833727360122,
+      "f1": 0.10912776991984914,
+      "recall": 0.0660763354168554,
+      "precision": 0.3182539682539683,
+      "accuracy": 0.8357962508535108,
+      "inner_metrics": [
+        {
+          "auc": 0.682856696358806,
+          "ap": 0.26500041321550294,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8305785123966942
+        },
+        {
+          "auc": 0.5962095605987446,
+          "ap": 0.22197414370892654,
+          "f1": 0.13333333333333333,
+          "recall": 0.07894736842105263,
+          "precision": 0.42857142857142855,
+          "accuracy": 0.84765625
+        },
+        {
+          "auc": 0.6874268232805832,
+          "ap": 0.36881738847607054,
+          "f1": 0.19801980198019803,
+          "recall": 0.12048192771084337,
+          "precision": 0.5555555555555556,
+          "accuracy": 0.7985074626865671
+        },
+        {
+          "auc": 0.4825102880658436,
+          "ap": 0.09873964619388938,
+          "f1": 0.07142857142857142,
+          "recall": 0.041666666666666664,
+          "precision": 0.25,
+          "accuracy": 0.9252873563218391
+        },
+        {
+          "auc": 0.5065392354124749,
+          "ap": 0.2373852720856715,
+          "f1": 0.14285714285714285,
+          "recall": 0.08928571428571429,
+          "precision": 0.35714285714285715,
+          "accuracy": 0.7769516728624535
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "ZN_PPM",
+          "PB_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "MG_PCT",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "MG_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "PB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 20,
+      "pid": 9,
+      "k": 2,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 0.1,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6494783844805132,
+      "ap": 0.28464189378287047,
+      "f1": 0.06756205464028023,
+      "recall": 0.03713292305034356,
+      "precision": 0.42222222222222217,
+      "accuracy": 0.8390468770194193,
+      "inner_metrics": [
+        {
+          "auc": 0.7397874667916862,
+          "ap": 0.3185613548409602,
+          "f1": 0.047058823529411764,
+          "recall": 0.02531645569620253,
+          "precision": 0.3333333333333333,
+          "accuracy": 0.8326446280991735
+        },
+        {
+          "auc": 0.6796233703524867,
+          "ap": 0.3270911048922803,
+          "f1": 0.09523809523809523,
+          "recall": 0.05263157894736842,
+          "precision": 0.5,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.6883332703856176,
+          "ap": 0.3495221753128167,
+          "f1": 0.08695652173913043,
+          "recall": 0.04819277108433735,
+          "precision": 0.4444444444444444,
+          "accuracy": 0.7910447761194029
+        },
+        {
+          "auc": 0.5595421810699588,
+          "ap": 0.12931194435498977,
+          "f1": 0.07407407407407407,
+          "recall": 0.041666666666666664,
+          "precision": 0.3333333333333333,
+          "accuracy": 0.9281609195402298
+        },
+        {
+          "auc": 0.580105633802817,
+          "ap": 0.29872288951330533,
+          "f1": 0.034482758620689655,
+          "recall": 0.017857142857142856,
+          "precision": 0.5,
+          "accuracy": 0.79182156133829
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 21,
+      "pid": 65,
+      "k": 3,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 200,
+        "max_depth": 2,
+        "learning_rate": 0.3,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6093183271407314,
+      "ap": 0.24141371982046725,
+      "f1": 0.3068332457260144,
+      "recall": 0.5782758042735328,
+      "precision": 0.21398907652960109,
+      "accuracy": 0.5932266301258393,
+      "inner_metrics": [
+        {
+          "auc": 0.6940771995624315,
+          "ap": 0.3095844219783749,
+          "f1": 0.362962962962963,
+          "recall": 0.620253164556962,
+          "precision": 0.25654450261780104,
+          "accuracy": 0.6446280991735537
+        },
+        {
+          "auc": 0.5882423949782715,
+          "ap": 0.2106790032960745,
+          "f1": 0.29347826086956524,
+          "recall": 0.7105263157894737,
+          "precision": 0.18493150684931506,
+          "accuracy": 0.4921875
+        },
+        {
+          "auc": 0.6775692110133323,
+          "ap": 0.3480576982262411,
+          "f1": 0.4083333333333333,
+          "recall": 0.5903614457831325,
+          "precision": 0.31210191082802546,
+          "accuracy": 0.6467661691542289
+        },
+        {
+          "auc": 0.5537551440329217,
+          "ap": 0.11367933521419923,
+          "f1": 0.14814814814814814,
+          "recall": 0.4166666666666667,
+          "precision": 0.09009009009009009,
+          "accuracy": 0.6695402298850575
+        },
+        {
+          "auc": 0.5329476861167002,
+          "ap": 0.2250681403874466,
+          "f1": 0.32124352331606215,
+          "recall": 0.5535714285714286,
+          "precision": 0.22627737226277372,
+          "accuracy": 0.5130111524163569
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CD_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "ZN_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 22,
+      "pid": 0,
+      "k": 2,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 10,
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6249484816028633,
+      "ap": 0.2598026419012677,
+      "f1": 0.09981861829319455,
+      "recall": 0.05825971631840008,
+      "precision": 0.42272727272727273,
+      "accuracy": 0.8358173610321714,
+      "inner_metrics": [
+        {
+          "auc": 0.7273949054539772,
+          "ap": 0.31307748213643893,
+          "f1": 0.08888888888888889,
+          "recall": 0.05063291139240506,
+          "precision": 0.36363636363636365,
+          "accuracy": 0.8305785123966942
+        },
+        {
+          "auc": 0.6435900531144374,
+          "ap": 0.2627857646916793,
+          "f1": 0.13636363636363635,
+          "recall": 0.07894736842105263,
+          "precision": 0.5,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.6615364278430336,
+          "ap": 0.3344508552936648,
+          "f1": 0.1346153846153846,
+          "recall": 0.08433734939759036,
+          "precision": 0.3333333333333333,
+          "accuracy": 0.7761194029850746
+        },
+        {
+          "auc": 0.5511831275720165,
+          "ap": 0.10958168505877183,
+          "f1": 0.07142857142857142,
+          "recall": 0.041666666666666664,
+          "precision": 0.25,
+          "accuracy": 0.9252873563218391
+        },
+        {
+          "auc": 0.5410378940308518,
+          "ap": 0.27911742232578385,
+          "f1": 0.06779661016949153,
+          "recall": 0.03571428571428571,
+          "precision": 0.6666666666666666,
+          "accuracy": 0.7955390334572491
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 3,
+      "cenario": "S4_Bi_MI",
+      "folha": "Catol\u00e9 da Rocha",
+      "candidate": 23,
+      "pid": 18,
+      "k": 2,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 100,
+        "max_depth": 7,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6023648412323614,
+      "ap": 0.2267174319062418,
+      "f1": 0.12247177658942365,
+      "recall": 0.08047863864327588,
+      "precision": 0.2739755519065864,
+      "accuracy": 0.823994427922568,
+      "inner_metrics": [
+        {
+          "auc": 0.7052508204406939,
+          "ap": 0.3089714998000599,
+          "f1": 0.2222222222222222,
+          "recall": 0.1518987341772152,
+          "precision": 0.41379310344827586,
+          "accuracy": 0.8264462809917356
+        },
+        {
+          "auc": 0.626569290197972,
+          "ap": 0.22774901174197307,
+          "f1": 0.08888888888888889,
+          "recall": 0.05263157894736842,
+          "precision": 0.2857142857142857,
+          "accuracy": 0.83984375
+        },
+        {
+          "auc": 0.6228991199909355,
+          "ap": 0.29323250537637624,
+          "f1": 0.18181818181818182,
+          "recall": 0.12048192771084337,
+          "precision": 0.37037037037037035,
+          "accuracy": 0.7761194029850746
+        },
+        {
+          "auc": 0.5308641975308642,
+          "ap": 0.07784560615893224,
+          "f1": 0.058823529411764705,
+          "recall": 0.041666666666666664,
+          "precision": 0.1,
+          "accuracy": 0.9080459770114943
+        },
+        {
+          "auc": 0.5262407780013415,
+          "ap": 0.22578853645386754,
+          "f1": 0.06060606060606061,
+          "recall": 0.03571428571428571,
+          "precision": 0.2,
+          "accuracy": 0.7695167286245354
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM"
+        ]
+      ]
+    }
+  ]
+}

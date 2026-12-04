@@ -1,0 +1,4290 @@
+{
+  "metrics": {
+    "protocolo": "E4",
+    "modelo": "MLP",
+    "fold": 5,
+    "cenario": "S3_Bi_Mo",
+    "folha": "Juazeirinho",
+    "auc": 0.5785480859010271,
+    "ap": 0.4350649547203598,
+    "f1": 0.5022421524663677,
+    "recall": 0.8235294117647058,
+    "precision": 0.36129032258064514,
+    "accuracy": 0.42783505154639173,
+    "pid": 46,
+    "k": 2,
+    "features": [
+      "BI_PPM",
+      "MO_PPM"
+    ],
+    "params": {
+      "learning_rate_init": 0.01,
+      "hidden_layer_sizes": [
+        32
+      ],
+      "alpha": 0.001,
+      "activation": "relu"
+    },
+    "candidate": 5,
+    "fit_seconds": 0.1069100000004255,
+    "predict_seconds": 0.00034749999940686394
+  },
+  "predictions": [
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1074,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6883146197661761
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1075,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6563840092904175
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1076,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6448165411621076
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1077,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7262880926485943
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1078,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6415180694011723
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1079,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6942127954332202
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1080,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6008383502373001
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1081,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6800718000160811
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1082,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6102081271688871
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1083,
+      "y": 1,
+      "pred": 1,
+      "score": 0.633546613062376
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1084,
+      "y": 0,
+      "pred": 0,
+      "score": 0.43159341012564617
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1085,
+      "y": 1,
+      "pred": 1,
+      "score": 0.9779985974567712
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1086,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7753651591170267
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1087,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8107715037511828
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1088,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7290988614959475
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1089,
+      "y": 1,
+      "pred": 1,
+      "score": 0.641259671069879
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1090,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6082386003665202
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1091,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7000605926174885
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1092,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6059904201308656
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1093,
+      "y": 1,
+      "pred": 0,
+      "score": 0.18521934614021365
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1094,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3664730458913394
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1095,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3994439962305084
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1096,
+      "y": 1,
+      "pred": 0,
+      "score": 0.27653784989547076
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1097,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6979306623807903
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1098,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7274564876013152
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1099,
+      "y": 0,
+      "pred": 1,
+      "score": 0.657174156290083
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1100,
+      "y": 1,
+      "pred": 0,
+      "score": 0.45748232144631695
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1101,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3054456579373781
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1102,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20408266457446816
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1103,
+      "y": 0,
+      "pred": 0,
+      "score": 0.15539745887286582
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1104,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2300154247101437
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1105,
+      "y": 0,
+      "pred": 0,
+      "score": 0.450306611286685
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1106,
+      "y": 0,
+      "pred": 1,
+      "score": 0.9469670527061893
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1107,
+      "y": 0,
+      "pred": 1,
+      "score": 0.661442040100607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1108,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6883014701420047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1109,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6060508483036839
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1110,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6447355111720735
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1111,
+      "y": 1,
+      "pred": 1,
+      "score": 0.620879127624079
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1112,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5472152371750826
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1113,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5502318910465205
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1114,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3666375737348548
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1115,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3665964388572515
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1116,
+      "y": 0,
+      "pred": 0,
+      "score": 0.36652788504848477
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1117,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3645375713510861
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1118,
+      "y": 1,
+      "pred": 0,
+      "score": 0.2485019661105336
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1119,
+      "y": 1,
+      "pred": 0,
+      "score": 0.36648675535639486
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1120,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3221034403778734
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1121,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3645375713510861
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1122,
+      "y": 1,
+      "pred": 0,
+      "score": 0.20142114375082118
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1123,
+      "y": 1,
+      "pred": 0,
+      "score": 0.4339971161971065
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1124,
+      "y": 1,
+      "pred": 1,
+      "score": 0.9619138245188016
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1125,
+      "y": 0,
+      "pred": 1,
+      "score": 0.9907483951023863
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1126,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7231920081085416
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1127,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6234154622301696
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1128,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7319187376282512
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1129,
+      "y": 1,
+      "pred": 1,
+      "score": 0.9364211987828561
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1130,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6227280143418193
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1131,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6452756541302791
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1132,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6469818660139953
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1133,
+      "y": 0,
+      "pred": 1,
+      "score": 0.9873463738352697
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1134,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5750763442912864
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1135,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7618135982103539
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1136,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7910763037307048
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1137,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6491820807103956
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1138,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8476049998482053
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1139,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7471533280985473
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1140,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7176336174300151
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1141,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7007227725403752
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1142,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7252131167846618
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1143,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7336795536459326
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1144,
+      "y": 0,
+      "pred": 1,
+      "score": 0.687388999066653
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1145,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6596984931215242
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1146,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7413175815344294
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1147,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6703152704093979
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1148,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6716139104541613
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1149,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6088507201375093
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1150,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7271992051344378
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1151,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6694054726941652
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1152,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6349954836499357
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1153,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6800718000160811
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1154,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6844120029047079
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1155,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7462392841928829
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1156,
+      "y": 1,
+      "pred": 0,
+      "score": 0.28205918102320904
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1157,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243006678202804
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1158,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7067276425573742
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1159,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6501880452983455
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1160,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6279888347427013
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1161,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6291496683449472
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1162,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6546287430794103
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1163,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6105022658447409
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1164,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6841604712075521
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1165,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6765283233951823
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1166,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5496028176818273
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1167,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6848548989696431
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1168,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6384036571179096
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1169,
+      "y": 0,
+      "pred": 0,
+      "score": 0.11897100739074618
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1170,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6622398529891349
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1171,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3665964388572515
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1172,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6440384832556065
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1173,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7021819130348792
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1174,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6996170866704859
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1175,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6873741974233603
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1176,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6633389646207617
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1177,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6788110117796856
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1178,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6980375444893401
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1179,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6342259267831274
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1180,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6433671458860865
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1181,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6630985719097191
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1182,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5964303447926197
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1183,
+      "y": 0,
+      "pred": 1,
+      "score": 0.541816891509115
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1184,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3651602363251318
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1185,
+      "y": 0,
+      "pred": 0,
+      "score": 0.450306611286685
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1186,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5946838226572546
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1187,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4666515978356956
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1188,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5671564290667872
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1189,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5153431609631639
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1190,
+      "y": 0,
+      "pred": 0,
+      "score": 0.45389207187047187
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1191,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4631199225125899
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1192,
+      "y": 0,
+      "pred": 0,
+      "score": 0.18447297618285247
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1193,
+      "y": 0,
+      "pred": 0,
+      "score": 0.29008555942943587
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1194,
+      "y": 0,
+      "pred": 0,
+      "score": 0.36288590080897304
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1195,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3665553059237928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1196,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6030403407920927
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1197,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6165498870445516
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1198,
+      "y": 1,
+      "pred": 0,
+      "score": 0.32949357183583644
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1199,
+      "y": 0,
+      "pred": 0,
+      "score": 0.46660750861795086
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1200,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5572227049972307
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1201,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2835895254201761
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1202,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5474298422914242
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1203,
+      "y": 0,
+      "pred": 0,
+      "score": 0.36666499806642
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1204,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6277126998910019
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1205,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5488312537584661
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1206,
+      "y": 0,
+      "pred": 0,
+      "score": 0.36694066873789627
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1207,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6107032187195136
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1208,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6085201726079407
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1209,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6059292319608162
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1210,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6647923290877639
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1211,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5874073362061983
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1212,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6569348501221182
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1213,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6989408881614643
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1214,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6880647808850072
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1215,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7124229568164672
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1216,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6614006154315719
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1217,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7076059248028332
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1218,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6530742905181955
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1219,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6358693680895058
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1220,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6212594926025047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1221,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6530742905181955
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1222,
+      "y": 0,
+      "pred": 0,
+      "score": 0.36658272766339084
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1223,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6715247097027541
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1224,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6551440259639706
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1225,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7108198911880238
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1226,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6747287903463737
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1227,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7108198911880238
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1228,
+      "y": 0,
+      "pred": 1,
+      "score": 0.641065220800804
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1229,
+      "y": 1,
+      "pred": 1,
+      "score": 0.618408216814388
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1230,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6664818539042275
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1231,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6800718000160811
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1232,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7437794956251206
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1233,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7710209312639589
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1234,
+      "y": 0,
+      "pred": 1,
+      "score": 0.603737743608179
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1235,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6521245926485608
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1236,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6716139104541613
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1237,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5855650383589129
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1238,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6645568193763167
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1239,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5902928626805438
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1240,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6734819765686494
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1241,
+      "y": 0,
+      "pred": 1,
+      "score": 0.757913120455024
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1242,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5900884457931788
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1243,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6882848748220509
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1244,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6925980459584505
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1245,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6430833162099145
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1246,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7265182364788446
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1247,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6422170032647774
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1248,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7442335759282211
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1249,
+      "y": 0,
+      "pred": 1,
+      "score": 0.659949278076261
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1250,
+      "y": 1,
+      "pred": 1,
+      "score": 0.686631572859375
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1251,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6514138394954514
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1252,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6413149223661417
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1253,
+      "y": 1,
+      "pred": 1,
+      "score": 0.705819032005565
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1254,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6259597192657335
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1255,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6349954836499357
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1256,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5981360022727039
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1257,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6866419543713623
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1258,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6165498870445516
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1259,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6680889547498654
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1260,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6869332234223423
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1261,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6104594113760448
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1262,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7782014232497092
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1263,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6667166898902047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1264,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6314143523455731
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1265,
+      "y": 0,
+      "pred": 1,
+      "score": 0.716862181449228
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1266,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6145628958371157
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "row": 1267,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6049804536448955
+    }
+  ],
+  "search": [
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 0,
+      "pid": 0,
+      "k": 2,
+      "params": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "activation": "relu",
+        "alpha": 0.0001,
+        "learning_rate_init": 0.001
+      },
+      "auc": 0.39720660752396497,
+      "ap": 0.09453122925580623,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.883646304384618,
+      "inner_metrics": [
+        {
+          "auc": 0.46442972350230405,
+          "ap": 0.05355548600963877,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.2789424743226679,
+          "ap": 0.084527444040475,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.35731530661516164,
+          "ap": 0.11466379702854455,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.4778409090909091,
+          "ap": 0.0644568910790379,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.4075046240887826,
+          "ap": 0.15545252812133492,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 1,
+      "pid": 38,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.0001,
+        "activation": "relu"
+      },
+      "auc": 0.662442481709303,
+      "ap": 0.23140485556357712,
+      "f1": 0.266559926319304,
+      "recall": 0.6626109765940276,
+      "precision": 0.1709641290612283,
+      "accuracy": 0.5621510693379109,
+      "inner_metrics": [
+        {
+          "auc": 0.7063652073732719,
+          "ap": 0.13512977720018976,
+          "f1": 0.24489795918367346,
+          "recall": 0.42857142857142855,
+          "precision": 0.17142857142857143,
+          "accuracy": 0.8587786259541985
+        },
+        {
+          "auc": 0.7347943700071855,
+          "ap": 0.2787779942646067,
+          "f1": 0.336,
+          "recall": 0.711864406779661,
+          "precision": 0.2198952879581152,
+          "accuracy": 0.6391304347826087
+        },
+        {
+          "auc": 0.6570497344278127,
+          "ap": 0.30542568900568345,
+          "f1": 0.27636363636363637,
+          "recall": 1.0,
+          "precision": 0.16033755274261605,
+          "accuracy": 0.22265625
+        },
+        {
+          "auc": 0.5861742424242423,
+          "ap": 0.10045595157842067,
+          "f1": 0.13253012048192772,
+          "recall": 0.4583333333333333,
+          "precision": 0.07746478873239436,
+          "accuracy": 0.5932203389830508
+        },
+        {
+          "auc": 0.6278288543140028,
+          "ap": 0.33723486576898504,
+          "f1": 0.34300791556728233,
+          "recall": 0.7142857142857143,
+          "precision": 0.22569444444444445,
+          "accuracy": 0.49696969696969695
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 2,
+      "pid": 64,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.6403498090154727,
+      "ap": 0.21772771577730055,
+      "f1": 0.26501844787780626,
+      "recall": 0.4398268324004274,
+      "precision": 0.19876419708000762,
+      "accuracy": 0.7199993864152161,
+      "inner_metrics": [
+        {
+          "auc": 0.6588421658986175,
+          "ap": 0.12540701187654574,
+          "f1": 0.2777777777777778,
+          "recall": 0.35714285714285715,
+          "precision": 0.22727272727272727,
+          "accuracy": 0.9007633587786259
+        },
+        {
+          "auc": 0.6894839173253308,
+          "ap": 0.2783744696962365,
+          "f1": 0.3211009174311927,
+          "recall": 0.5932203389830508,
+          "precision": 0.22012578616352202,
+          "accuracy": 0.6782608695652174
+        },
+        {
+          "auc": 0.6371318203766296,
+          "ap": 0.2836242389241377,
+          "f1": 0.27956989247311825,
+          "recall": 0.6842105263157895,
+          "precision": 0.17567567567567569,
+          "accuracy": 0.4765625
+        },
+        {
+          "auc": 0.599179292929293,
+          "ap": 0.09981135032172044,
+          "f1": 0.10909090909090909,
+          "recall": 0.125,
+          "precision": 0.0967741935483871,
+          "accuracy": 0.8615819209039548
+        },
+        {
+          "auc": 0.6171118485474921,
+          "ap": 0.3014215080678624,
+          "f1": 0.33755274261603374,
+          "recall": 0.43956043956043955,
+          "precision": 0.273972602739726,
+          "accuracy": 0.6828282828282828
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 3,
+      "pid": 20,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "tanh"
+      },
+      "auc": 0.6760789031494261,
+      "ap": 0.23969042678274635,
+      "f1": 0.24498529698529697,
+      "recall": 0.5982492084186999,
+      "precision": 0.15956198374315625,
+      "accuracy": 0.61594730459831,
+      "inner_metrics": [
+        {
+          "auc": 0.7674251152073732,
+          "ap": 0.15964978232449184,
+          "f1": 0.26666666666666666,
+          "recall": 0.42857142857142855,
+          "precision": 0.1935483870967742,
+          "accuracy": 0.8740458015267175
+        },
+        {
+          "auc": 0.7135762289192276,
+          "ap": 0.26732362691461325,
+          "f1": 0.30952380952380953,
+          "recall": 0.8813559322033898,
+          "precision": 0.18772563176895307,
+          "accuracy": 0.4956521739130435
+        },
+        {
+          "auc": 0.6434089811685177,
+          "ap": 0.3169314798309857,
+          "f1": 0.27636363636363637,
+          "recall": 1.0,
+          "precision": 0.16033755274261605,
+          "accuracy": 0.22265625
+        },
+        {
+          "auc": 0.5909722222222222,
+          "ap": 0.10135309041422022,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9096045197740112
+        },
+        {
+          "auc": 0.66501196822979,
+          "ap": 0.3531941544294206,
+          "f1": 0.37237237237237236,
+          "recall": 0.6813186813186813,
+          "precision": 0.256198347107438,
+          "accuracy": 0.5777777777777777
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 4,
+      "pid": 19,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.001,
+        "activation": "tanh"
+      },
+      "auc": 0.6814049909147694,
+      "ap": 0.24136073557121057,
+      "f1": 0.2793984003333658,
+      "recall": 0.6614251567641398,
+      "precision": 0.18056341597290454,
+      "accuracy": 0.6057603519468339,
+      "inner_metrics": [
+        {
+          "auc": 0.7740495391705069,
+          "ap": 0.15713256049242874,
+          "f1": 0.25396825396825395,
+          "recall": 0.5714285714285714,
+          "precision": 0.16326530612244897,
+          "accuracy": 0.8206106870229007
+        },
+        {
+          "auc": 0.7252842470095946,
+          "ap": 0.2756824245435702,
+          "f1": 0.34220532319391633,
+          "recall": 0.7627118644067796,
+          "precision": 0.22058823529411764,
+          "accuracy": 0.6239130434782608
+        },
+        {
+          "auc": 0.6448575567358763,
+          "ap": 0.3180516530289492,
+          "f1": 0.2783882783882784,
+          "recall": 1.0,
+          "precision": 0.16170212765957448,
+          "accuracy": 0.23046875
+        },
+        {
+          "auc": 0.5970328282828283,
+          "ap": 0.1021352323146725,
+          "f1": 0.14893617021276595,
+          "recall": 0.2916666666666667,
+          "precision": 0.1,
+          "accuracy": 0.7740112994350282
+        },
+        {
+          "auc": 0.6658007833750408,
+          "ap": 0.3538018074764323,
+          "f1": 0.37349397590361444,
+          "recall": 0.6813186813186813,
+          "precision": 0.2572614107883817,
+          "accuracy": 0.5797979797979798
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 5,
+      "pid": 46,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.001,
+        "activation": "relu"
+      },
+      "auc": 0.6941365757675484,
+      "ap": 0.23968049682299508,
+      "f1": 0.27854719115423854,
+      "recall": 0.6662480026663791,
+      "precision": 0.17940079493654174,
+      "accuracy": 0.6144185072452262,
+      "inner_metrics": [
+        {
+          "auc": 0.7809619815668203,
+          "ap": 0.14347021891091408,
+          "f1": 0.21951219512195122,
+          "recall": 0.6428571428571429,
+          "precision": 0.1323529411764706,
+          "accuracy": 0.7557251908396947
+        },
+        {
+          "auc": 0.7536032799357539,
+          "ap": 0.2766427408662853,
+          "f1": 0.3333333333333333,
+          "recall": 0.7966101694915254,
+          "precision": 0.21076233183856502,
+          "accuracy": 0.591304347826087
+        },
+        {
+          "auc": 0.6387011105746017,
+          "ap": 0.3144368366345982,
+          "f1": 0.2857142857142857,
+          "recall": 0.868421052631579,
+          "precision": 0.17098445595854922,
+          "accuracy": 0.35546875
+        },
+        {
+          "auc": 0.6289772727272727,
+          "ap": 0.10898654570127916,
+          "f1": 0.16981132075471697,
+          "recall": 0.375,
+          "precision": 0.10975609756097561,
+          "accuracy": 0.751412429378531
+        },
+        {
+          "auc": 0.6684392340332934,
+          "ap": 0.3548661420018985,
+          "f1": 0.38436482084690554,
+          "recall": 0.6483516483516484,
+          "precision": 0.27314814814814814,
+          "accuracy": 0.6181818181818182
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 6,
+      "pid": 0,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.515996322700316,
+      "ap": 0.13492645064271422,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.883646304384618,
+      "inner_metrics": [
+        {
+          "auc": 0.617655529953917,
+          "ap": 0.08051175931487267,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.5240077771672513,
+          "ap": 0.1330189502275675,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.4886528247223564,
+          "ap": 0.1678908598791861,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.523800505050505,
+          "ap": 0.10937620200354986,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.42586497660755085,
+          "ap": 0.18383448178839495,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 7,
+      "pid": 9,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.1,
+        "activation": "relu"
+      },
+      "auc": 0.6412734180119101,
+      "ap": 0.19937082465376116,
+      "f1": 0.036650485436893206,
+      "recall": 0.020879120879120878,
+      "precision": 0.15,
+      "accuracy": 0.8795712467429844,
+      "inner_metrics": [
+        {
+          "auc": 0.7599366359447004,
+          "ap": 0.20855115154343318,
+          "f1": 0.125,
+          "recall": 0.07142857142857142,
+          "precision": 0.5,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.6978528255632106,
+          "ap": 0.2412708232645422,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8673913043478261
+        },
+        {
+          "auc": 0.5624698213423467,
+          "ap": 0.19273179889919279,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.84765625
+        },
+        {
+          "auc": 0.6399621212121211,
+          "ap": 0.12067217372092094,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.5461456859971712,
+          "ap": 0.23362817584071657,
+          "f1": 0.05825242718446602,
+          "recall": 0.03296703296703297,
+          "precision": 0.25,
+          "accuracy": 0.804040404040404
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 8,
+      "pid": 65,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.0001,
+        "activation": "relu"
+      },
+      "auc": 0.6823215413471045,
+      "ap": 0.24224689225563925,
+      "f1": 0.28120796812356913,
+      "recall": 0.5473050291961978,
+      "precision": 0.1916560092236804,
+      "accuracy": 0.6790149959393135,
+      "inner_metrics": [
+        {
+          "auc": 0.7415034562211981,
+          "ap": 0.14259482708148755,
+          "f1": 0.19607843137254902,
+          "recall": 0.35714285714285715,
+          "precision": 0.13513513513513514,
+          "accuracy": 0.8435114503816794
+        },
+        {
+          "auc": 0.7632824717866352,
+          "ap": 0.3000923214422574,
+          "f1": 0.33992094861660077,
+          "recall": 0.7288135593220338,
+          "precision": 0.22164948453608246,
+          "accuracy": 0.6369565217391304
+        },
+        {
+          "auc": 0.6265089328826653,
+          "ap": 0.3079395970028018,
+          "f1": 0.26455026455026454,
+          "recall": 0.6578947368421053,
+          "precision": 0.16556291390728478,
+          "accuracy": 0.45703125
+        },
+        {
+          "auc": 0.6211489898989898,
+          "ap": 0.10968707332725054,
+          "f1": 0.21333333333333335,
+          "recall": 0.3333333333333333,
+          "precision": 0.1568627450980392,
+          "accuracy": 0.8333333333333334
+        },
+        {
+          "auc": 0.6591638559460342,
+          "ap": 0.350920642424399,
+          "f1": 0.39215686274509803,
+          "recall": 0.6593406593406593,
+          "precision": 0.27906976744186046,
+          "accuracy": 0.6242424242424243
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 9,
+      "pid": 63,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "tanh"
+      },
+      "auc": 0.5454125660869747,
+      "ap": 0.14097524128826183,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8771063283531166,
+      "inner_metrics": [
+        {
+          "auc": 0.4451324884792627,
+          "ap": 0.04919667993766147,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.5670780675430068,
+          "ap": 0.1487316417857527,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.5783437952679865,
+          "ap": 0.19728711540214025,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.5301136363636364,
+          "ap": 0.07280894928633105,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9096045197740112
+        },
+        {
+          "auc": 0.6063948427809813,
+          "ap": 0.2368518200294238,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.806060606060606
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 10,
+      "pid": 19,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.4134521196768251,
+      "ap": 0.10141308703217941,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.883646304384618,
+      "inner_metrics": [
+        {
+          "auc": 0.48315092165898615,
+          "ap": 0.0543922867510435,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.35295236485058545,
+          "ap": 0.09574021484688641,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.40427329792370836,
+          "ap": 0.13084056815672276,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.4673611111111111,
+          "ap": 0.07405046816968577,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.35952290283973454,
+          "ap": 0.1520418972365587,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 11,
+      "pid": 63,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001,
+        "activation": "tanh"
+      },
+      "auc": 0.4757757790400324,
+      "ap": 0.11741788537202622,
+      "f1": 0.009523809523809523,
+      "recall": 0.005263157894736842,
+      "precision": 0.05,
+      "accuracy": 0.8816490217759224,
+      "inner_metrics": [
+        {
+          "auc": 0.517713133640553,
+          "ap": 0.058744204152497294,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.4248911619256942,
+          "ap": 0.11087579681634492,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8695652173913043
+        },
+        {
+          "auc": 0.47959922742636407,
+          "ap": 0.14646323583426468,
+          "f1": 0.047619047619047616,
+          "recall": 0.02631578947368421,
+          "precision": 0.25,
+          "accuracy": 0.84375
+        },
+        {
+          "auc": 0.5337752525252525,
+          "ap": 0.10456569676115525,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.42290011968229796,
+          "ap": 0.166440493295869,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 12,
+      "pid": 1,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.001,
+        "activation": "relu"
+      },
+      "auc": 0.6456790492781102,
+      "ap": 0.22469324449015354,
+      "f1": 0.24211416077394846,
+      "recall": 0.6748944558266593,
+      "precision": 0.15005904478151227,
+      "accuracy": 0.5340743826894931,
+      "inner_metrics": [
+        {
+          "auc": 0.7115495391705069,
+          "ap": 0.1480614839748459,
+          "f1": 0.1927710843373494,
+          "recall": 0.5714285714285714,
+          "precision": 0.11594202898550725,
+          "accuracy": 0.7442748091603053
+        },
+        {
+          "auc": 0.6622638319455598,
+          "ap": 0.27021336491937653,
+          "f1": 0.2777777777777778,
+          "recall": 0.847457627118644,
+          "precision": 0.16611295681063123,
+          "accuracy": 0.43478260869565216
+        },
+        {
+          "auc": 0.6482375663930469,
+          "ap": 0.2874920693245516,
+          "f1": 0.2783882783882784,
+          "recall": 1.0,
+          "precision": 0.16170212765957448,
+          "accuracy": 0.23046875
+        },
+        {
+          "auc": 0.5856691919191919,
+          "ap": 0.1003983456576821,
+          "f1": 0.125,
+          "recall": 0.20833333333333334,
+          "precision": 0.08928571428571429,
+          "accuracy": 0.8022598870056498
+        },
+        {
+          "auc": 0.6206751169622456,
+          "ap": 0.31730095857431145,
+          "f1": 0.33663366336633666,
+          "recall": 0.7472527472527473,
+          "precision": 0.21725239616613418,
+          "accuracy": 0.4585858585858586
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 13,
+      "pid": 11,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "tanh"
+      },
+      "auc": 0.3380391791481065,
+      "ap": 0.09003495828783296,
+      "f1": 0.04250356444479918,
+      "recall": 0.08791364003228411,
+      "precision": 0.030753995766681093,
+      "accuracy": 0.6658056552704077,
+      "inner_metrics": [
+        {
+          "auc": 0.35267857142857145,
+          "ap": 0.04469304802650395,
+          "f1": 0.03076923076923077,
+          "recall": 0.07142857142857142,
+          "precision": 0.0196078431372549,
+          "accuracy": 0.7595419847328244
+        },
+        {
+          "auc": 0.2381968806796568,
+          "ap": 0.08070702223944767,
+          "f1": 0.01098901098901099,
+          "recall": 0.01694915254237288,
+          "precision": 0.008130081300813009,
+          "accuracy": 0.6086956521739131
+        },
+        {
+          "auc": 0.3760260743602124,
+          "ap": 0.12234799714528652,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.828125
+        },
+        {
+          "auc": 0.3825126262626263,
+          "ap": 0.056496787536249704,
+          "f1": 0.05917159763313609,
+          "recall": 0.20833333333333334,
+          "precision": 0.034482758620689655,
+          "accuracy": 0.5508474576271186
+        },
+        {
+          "auc": 0.3407817430094658,
+          "ap": 0.14592993649167693,
+          "f1": 0.11158798283261803,
+          "recall": 0.14285714285714285,
+          "precision": 0.09154929577464789,
+          "accuracy": 0.5818181818181818
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 14,
+      "pid": 10,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.0001,
+        "activation": "tanh"
+      },
+      "auc": 0.6940316250586773,
+      "ap": 0.236452448168709,
+      "f1": 0.26738953094166806,
+      "recall": 0.7657431551499349,
+      "precision": 0.16729795921823992,
+      "accuracy": 0.5288169958407423,
+      "inner_metrics": [
+        {
+          "auc": 0.7870103686635944,
+          "ap": 0.15275361631260062,
+          "f1": 0.18045112781954886,
+          "recall": 0.8571428571428571,
+          "precision": 0.10084033613445378,
+          "accuracy": 0.583969465648855
+        },
+        {
+          "auc": 0.7605773701339871,
+          "ap": 0.292502706972197,
+          "f1": 0.3450479233226837,
+          "recall": 0.9152542372881356,
+          "precision": 0.2125984251968504,
+          "accuracy": 0.5543478260869565
+        },
+        {
+          "auc": 0.6413568324480927,
+          "ap": 0.3091973383064362,
+          "f1": 0.2620689655172414,
+          "recall": 1.0,
+          "precision": 0.15079365079365079,
+          "accuracy": 0.1640625
+        },
+        {
+          "auc": 0.6154671717171718,
+          "ap": 0.10414332845486589,
+          "f1": 0.17475728155339806,
+          "recall": 0.375,
+          "precision": 0.11392405063291139,
+          "accuracy": 0.7598870056497176
+        },
+        {
+          "auc": 0.6657463823305407,
+          "ap": 0.32366525079744535,
+          "f1": 0.37462235649546827,
+          "recall": 0.6813186813186813,
+          "precision": 0.25833333333333336,
+          "accuracy": 0.5818181818181818
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 15,
+      "pid": 0,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.1,
+        "activation": "relu"
+      },
+      "auc": 0.6297188249923391,
+      "ap": 0.21663094185620652,
+      "f1": 0.019047619047619046,
+      "recall": 0.010526315789473684,
+      "precision": 0.1,
+      "accuracy": 0.8821195868273662,
+      "inner_metrics": [
+        {
+          "auc": 0.7046370967741936,
+          "ap": 0.14139900354604518,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9389312977099237
+        },
+        {
+          "auc": 0.6610380827592037,
+          "ap": 0.2428053492813135,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.6527040077257364,
+          "ap": 0.30932101252040933,
+          "f1": 0.09523809523809523,
+          "recall": 0.05263157894736842,
+          "precision": 0.5,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.5422348484848485,
+          "ap": 0.09209198138209237,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.5879800892177129,
+          "ap": 0.29753736255117225,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 16,
+      "pid": 0,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.0001,
+        "activation": "tanh"
+      },
+      "auc": 0.690759954278992,
+      "ap": 0.24563119588359159,
+      "f1": 0.20497546335406214,
+      "recall": 1.0,
+      "precision": 0.11635369561538192,
+      "accuracy": 0.11635369561538192,
+      "inner_metrics": [
+        {
+          "auc": 0.7717453917050692,
+          "ap": 0.1605880505864413,
+          "f1": 0.10144927536231885,
+          "recall": 1.0,
+          "precision": 0.05343511450381679,
+          "accuracy": 0.05343511450381679
+        },
+        {
+          "auc": 0.7554207701086267,
+          "ap": 0.29014252894929426,
+          "f1": 0.22736030828516376,
+          "recall": 1.0,
+          "precision": 0.1282608695652174,
+          "accuracy": 0.1282608695652174
+        },
+        {
+          "auc": 0.6434693384838243,
+          "ap": 0.3178370098187509,
+          "f1": 0.2585034013605442,
+          "recall": 1.0,
+          "precision": 0.1484375,
+          "accuracy": 0.1484375
+        },
+        {
+          "auc": 0.6152146464646464,
+          "ap": 0.10469677294123729,
+          "f1": 0.12698412698412698,
+          "recall": 1.0,
+          "precision": 0.06779661016949153,
+          "accuracy": 0.06779661016949153
+        },
+        {
+          "auc": 0.667949624632793,
+          "ap": 0.35489161712223427,
+          "f1": 0.310580204778157,
+          "recall": 1.0,
+          "precision": 0.18383838383838383,
+          "accuracy": 0.18383838383838383
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 17,
+      "pid": 29,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.0001,
+        "activation": "relu"
+      },
+      "auc": 0.523867234234834,
+      "ap": 0.14090239644055333,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.883646304384618,
+      "inner_metrics": [
+        {
+          "auc": 0.6121831797235022,
+          "ap": 0.10944152570412992,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.4471659833467179,
+          "ap": 0.12254501829033254,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.4694591984548527,
+          "ap": 0.13420806136569371,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.5884469696969697,
+          "ap": 0.14233229987328305,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.502080839952127,
+          "ap": 0.19598507696932754,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 18,
+      "pid": 63,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001,
+        "activation": "relu"
+      },
+      "auc": 0.5648040729318795,
+      "ap": 0.1516752272146358,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.883646304384618,
+      "inner_metrics": [
+        {
+          "auc": 0.6755472350230415,
+          "ap": 0.12772254203795197,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.585400904518365,
+          "ap": 0.17411443257351378,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.4387976822790922,
+          "ap": 0.13952462839343752,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.6479797979797979,
+          "ap": 0.11557251461186324,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.4762947448591013,
+          "ap": 0.2014420184564125,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 19,
+      "pid": 29,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.01,
+        "activation": "tanh"
+      },
+      "auc": 0.6673773815631439,
+      "ap": 0.23668445881526984,
+      "f1": 0.24191502413576713,
+      "recall": 0.8006009155875347,
+      "precision": 0.14446007130510347,
+      "accuracy": 0.44166624953377853,
+      "inner_metrics": [
+        {
+          "auc": 0.707229262672811,
+          "ap": 0.12633373547533722,
+          "f1": 0.15492957746478872,
+          "recall": 0.7857142857142857,
+          "precision": 0.0859375,
+          "accuracy": 0.5419847328244275
+        },
+        {
+          "auc": 0.742740606111839,
+          "ap": 0.30520738018218324,
+          "f1": 0.2871287128712871,
+          "recall": 0.9830508474576272,
+          "precision": 0.1681159420289855,
+          "accuracy": 0.3739130434782609
+        },
+        {
+          "auc": 0.6164896185417673,
+          "ap": 0.304291595589133,
+          "f1": 0.2527075812274368,
+          "recall": 0.9210526315789473,
+          "precision": 0.14644351464435146,
+          "accuracy": 0.19140625
+        },
+        {
+          "auc": 0.6114267676767676,
+          "ap": 0.09830913268903879,
+          "f1": 0.16326530612244897,
+          "recall": 0.5,
+          "precision": 0.0975609756097561,
+          "accuracy": 0.652542372881356
+        },
+        {
+          "auc": 0.6590006528125341,
+          "ap": 0.3492804501406569,
+          "f1": 0.3515439429928741,
+          "recall": 0.8131868131868132,
+          "precision": 0.22424242424242424,
+          "accuracy": 0.4484848484848485
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 20,
+      "pid": 11,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.0001,
+        "activation": "relu"
+      },
+      "auc": 0.6758963878319456,
+      "ap": 0.2206950734355492,
+      "f1": 0.1920563494476538,
+      "recall": 0.33273544029565444,
+      "precision": 0.1388990438695163,
+      "accuracy": 0.7615765653324693,
+      "inner_metrics": [
+        {
+          "auc": 0.7677131336405529,
+          "ap": 0.15339395056923905,
+          "f1": 0.21739130434782608,
+          "recall": 0.35714285714285715,
+          "precision": 0.15625,
+          "accuracy": 0.8625954198473282
+        },
+        {
+          "auc": 0.7591402848810178,
+          "ap": 0.29457431296395664,
+          "f1": 0.3487179487179487,
+          "recall": 0.576271186440678,
+          "precision": 0.25,
+          "accuracy": 0.7239130434782609
+        },
+        {
+          "auc": 0.638338966682762,
+          "ap": 0.3132514680282712,
+          "f1": 0.2787878787878788,
+          "recall": 0.6052631578947368,
+          "precision": 0.18110236220472442,
+          "accuracy": 0.53515625
+        },
+        {
+          "auc": 0.6684974747474747,
+          "ap": 0.12024989153730528,
+          "f1": 0.11538461538461539,
+          "recall": 0.125,
+          "precision": 0.10714285714285714,
+          "accuracy": 0.8700564971751412
+        },
+        {
+          "auc": 0.5457920792079208,
+          "ap": 0.22200574407897392,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 21,
+      "pid": 18,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "tanh"
+      },
+      "auc": 0.3614756489208747,
+      "ap": 0.09262181500067843,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.883646304384618,
+      "inner_metrics": [
+        {
+          "auc": 0.3970334101382489,
+          "ap": 0.047907210916441276,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.2696014201783677,
+          "ap": 0.08358551513567436,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.38568324480927085,
+          "ap": 0.126326032778473,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.41395202020202015,
+          "ap": 0.0591334439927166,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9322033898305084
+        },
+        {
+          "auc": 0.3411081492764661,
+          "ap": 0.14615687218008683,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 22,
+      "pid": 65,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.6925710844825433,
+      "ap": 0.24430318642348756,
+      "f1": 0.2873418708733594,
+      "recall": 0.6529632425261328,
+      "precision": 0.1880522067101807,
+      "accuracy": 0.6311486280517687,
+      "inner_metrics": [
+        {
+          "auc": 0.7942108294930875,
+          "ap": 0.15698044009955467,
+          "f1": 0.23529411764705882,
+          "recall": 0.5714285714285714,
+          "precision": 0.14814814814814814,
+          "accuracy": 0.8015267175572519
+        },
+        {
+          "auc": 0.7591402848810178,
+          "ap": 0.2929359666776377,
+          "f1": 0.3333333333333333,
+          "recall": 0.7796610169491526,
+          "precision": 0.2119815668202765,
+          "accuracy": 0.6
+        },
+        {
+          "auc": 0.6426846933848382,
+          "ap": 0.31592898991674623,
+          "f1": 0.2892561983471074,
+          "recall": 0.9210526315789473,
+          "precision": 0.1715686274509804,
+          "accuracy": 0.328125
+        },
+        {
+          "auc": 0.6010732323232324,
+          "ap": 0.10266389576061902,
+          "f1": 0.19047619047619047,
+          "recall": 0.3333333333333333,
+          "precision": 0.13333333333333333,
+          "accuracy": 0.807909604519774
+        },
+        {
+          "auc": 0.6657463823305407,
+          "ap": 0.35300663966288015,
+          "f1": 0.3883495145631068,
+          "recall": 0.6593406593406593,
+          "precision": 0.27522935779816515,
+          "accuracy": 0.6181818181818182
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "MLP",
+      "fold": 5,
+      "cenario": "S3_Bi_Mo",
+      "folha": "Juazeirinho",
+      "candidate": 23,
+      "pid": 47,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "tanh"
+      },
+      "auc": 0.578796333480365,
+      "ap": 0.16341125118916017,
+      "f1": 0.2331125449653763,
+      "recall": 0.4632305993144531,
+      "precision": 0.17075488989609242,
+      "accuracy": 0.6380371388850676,
+      "inner_metrics": [
+        {
+          "auc": 0.5203052995391706,
+          "ap": 0.06263836958790336,
+          "f1": 0.10062893081761007,
+          "recall": 0.5714285714285714,
+          "precision": 0.05517241379310345,
+          "accuracy": 0.4541984732824427
+        },
+        {
+          "auc": 0.6283232596474915,
+          "ap": 0.19994606067265666,
+          "f1": 0.25287356321839083,
+          "recall": 0.3728813559322034,
+          "precision": 0.19130434782608696,
+          "accuracy": 0.717391304347826
+        },
+        {
+          "auc": 0.591260260743602,
+          "ap": 0.2236037754208661,
+          "f1": 0.29411764705882354,
+          "recall": 0.39473684210526316,
+          "precision": 0.234375,
+          "accuracy": 0.71875
+        },
+        {
+          "auc": 0.5243055555555556,
+          "ap": 0.07484630623310815,
+          "f1": 0.13157894736842105,
+          "recall": 0.4166666666666667,
+          "precision": 0.078125,
+          "accuracy": 0.6271186440677966
+        },
+        {
+          "auc": 0.6297872919160048,
+          "ap": 0.25602174403126665,
+          "f1": 0.38636363636363635,
+          "recall": 0.5604395604395604,
+          "precision": 0.2947976878612717,
+          "accuracy": 0.6727272727272727
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "MO_PPM"
+        ]
+      ]
+    }
+  ]
+}

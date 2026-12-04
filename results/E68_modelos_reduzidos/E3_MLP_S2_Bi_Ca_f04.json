@@ -1,0 +1,4378 @@
+{
+  "metrics": {
+    "protocolo": "E3",
+    "modelo": "MLP",
+    "fold": 4,
+    "cenario": "S2_Bi_Ca",
+    "folha": "mista",
+    "auc": 0.6525812238389476,
+    "ap": 0.2868030215113919,
+    "f1": 0.2857142857142857,
+    "recall": 0.4827586206896552,
+    "precision": 0.2028985507246377,
+    "accuracy": 0.6534653465346535,
+    "pid": 47,
+    "k": 2,
+    "features": [
+      "BI_PPM",
+      "CA_PCT"
+    ],
+    "params": {
+      "learning_rate_init": 0.01,
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "alpha": 0.1,
+      "activation": "tanh"
+    },
+    "candidate": 20,
+    "fit_seconds": 0.02149404099873209,
+    "predict_seconds": 0.0003554169998096768
+  },
+  "predictions": [
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 7,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3296596459625271
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 9,
+      "y": 1,
+      "pred": 0,
+      "score": 0.30264516427027577
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 10,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32320603538227494
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 33,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5309106173875192
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 42,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6697572529340946
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 44,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6652793257210227
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 49,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6672228259088029
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 53,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41917790400709676
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 62,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8540547632028481
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 77,
+      "y": 0,
+      "pred": 0,
+      "score": 0.42478347691187696
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 78,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5743382055808874
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 92,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4799167117101833
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 132,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28485055871578246
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 136,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3322810336926478
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 137,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32320603538227494
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 141,
+      "y": 0,
+      "pred": 0,
+      "score": 0.31445352130428433
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 146,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3120219920995657
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 176,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7667183106808411
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 220,
+      "y": 0,
+      "pred": 0,
+      "score": 0.341690957824063
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 245,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3096240120201327
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 263,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3518355696860301
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 291,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28678076992688817
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 312,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4046573276787782
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 327,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37487416118878464
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 329,
+      "y": 0,
+      "pred": 0,
+      "score": 0.42702108584268217
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 330,
+      "y": 0,
+      "pred": 0,
+      "score": 0.357006934563843
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 337,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3789034050369608
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 342,
+      "y": 1,
+      "pred": 0,
+      "score": 0.370154054359213
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 375,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4035509800561069
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 377,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39371728601831446
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 385,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8403817244873465
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 388,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8301152678437655
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 397,
+      "y": 0,
+      "pred": 1,
+      "score": 0.535727568063515
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 405,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5372751293499752
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 407,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4885970506870773
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 413,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5717002978287257
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 418,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5232083144247635
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 419,
+      "y": 1,
+      "pred": 0,
+      "score": 0.41581336371535704
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 424,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4429903330143973
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 425,
+      "y": 0,
+      "pred": 0,
+      "score": 0.44711499128123766
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 439,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41917790400709676
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 463,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6266266375433841
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 472,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3915687618825919
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 489,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7546810063418846
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 490,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7370806244120646
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 492,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4987276337392298
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 531,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3772568724538927
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 547,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8527214590112847
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 558,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5588448447043389
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 564,
+      "y": 0,
+      "pred": 1,
+      "score": 0.713311529471475
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 569,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8074106218955291
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 575,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5696253645042637
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 577,
+      "y": 1,
+      "pred": 1,
+      "score": 0.895201315423291
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 582,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41690967194049033
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 583,
+      "y": 0,
+      "pred": 1,
+      "score": 0.713311529471475
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 587,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41904416027500946
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 588,
+      "y": 0,
+      "pred": 0,
+      "score": 0.29844835131316183
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 607,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8661245211042483
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 620,
+      "y": 0,
+      "pred": 1,
+      "score": 0.809699105425866
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 651,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4345957082723739
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 652,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3194112168866039
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 660,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4789337460724706
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 675,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5214219504308083
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 679,
+      "y": 1,
+      "pred": 0,
+      "score": 0.4895412555216264
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 707,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4808962507140708
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 714,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4419067803457872
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 715,
+      "y": 0,
+      "pred": 0,
+      "score": 0.370154054359213
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 717,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6008853194874121
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 718,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4584430659158479
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 720,
+      "y": 0,
+      "pred": 0,
+      "score": 0.49048106398858166
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 730,
+      "y": 0,
+      "pred": 0,
+      "score": 0.365504392035121
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 734,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4068763784309465
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 736,
+      "y": 0,
+      "pred": 0,
+      "score": 0.40024655363687883
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 738,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4769579566727718
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 741,
+      "y": 0,
+      "pred": 0,
+      "score": 0.373688182340747
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 747,
+      "y": 0,
+      "pred": 0,
+      "score": 0.31081871820961027
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 749,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2981843103019505
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 750,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4789337460724706
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 751,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3309677145083266
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 762,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5168430203581793
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 769,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4035509800561069
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 779,
+      "y": 0,
+      "pred": 0,
+      "score": 0.41784808481858876
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 795,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2981843103019505
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 797,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25672245653367765
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 819,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8120306273944579
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 826,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2888667630813196
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 838,
+      "y": 0,
+      "pred": 0,
+      "score": 0.29494555103625975
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 893,
+      "y": 1,
+      "pred": 0,
+      "score": 0.2970943402534956
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 896,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3796526186216711
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 913,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2981843103019505
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 921,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3349224925787615
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 953,
+      "y": 0,
+      "pred": 0,
+      "score": 0.30639876483565687
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 960,
+      "y": 0,
+      "pred": 0,
+      "score": 0.23875269821138662
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 974,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2907755980395867
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 976,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3598087758166807
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 994,
+      "y": 0,
+      "pred": 0,
+      "score": 0.336741342178592
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1007,
+      "y": 0,
+      "pred": 0,
+      "score": 0.43146526160963855
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1015,
+      "y": 0,
+      "pred": 0,
+      "score": 0.34066027003382654
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1024,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5275565933358344
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1029,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4847780853007215
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1047,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5776612958931496
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1061,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2807868770414887
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1064,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4012967160152073
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1068,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3349224925787615
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1096,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3075962345669003
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1104,
+      "y": 0,
+      "pred": 0,
+      "score": 0.30726099766449544
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1105,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33822557417502863
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1106,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8897089994736321
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1150,
+      "y": 0,
+      "pred": 1,
+      "score": 0.788346241855206
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1157,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7589972302675955
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1158,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8273767581786161
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1168,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6685463838122903
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1172,
+      "y": 1,
+      "pred": 1,
+      "score": 0.7542619529987361
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1186,
+      "y": 0,
+      "pred": 0,
+      "score": 0.448403983417498
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1188,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4895412555216264
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1202,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4252279857767275
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1216,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7788575219846663
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1219,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7558624093054452
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1221,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7899832800004217
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1229,
+      "y": 1,
+      "pred": 1,
+      "score": 0.634592424772627
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1234,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4638521402219211
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1235,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7562311400756995
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1249,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7628525624085478
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1253,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8595115634897492
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1260,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8234503203880535
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1267,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5205189381098126
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1275,
+      "y": 0,
+      "pred": 0,
+      "score": 0.49231165626952506
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1300,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3322810336926478
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1303,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8798486763202797
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1308,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8363851491566502
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1322,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8842917116239393
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1328,
+      "y": 0,
+      "pred": 0,
+      "score": 0.30639876483565687
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1329,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6963167568775863
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1330,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3441978874161369
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1348,
+      "y": 1,
+      "pred": 0,
+      "score": 0.4398186901827502
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1360,
+      "y": 1,
+      "pred": 0,
+      "score": 0.46249229960089033
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1376,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3915687618825919
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1384,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39915046990670056
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1386,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3449323068462697
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1390,
+      "y": 1,
+      "pred": 0,
+      "score": 0.41293836120631744
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1393,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33295678074412455
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1403,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3590446274595449
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1406,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3457408467056551
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1417,
+      "y": 1,
+      "pred": 1,
+      "score": 0.8643957358011577
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1419,
+      "y": 0,
+      "pred": 1,
+      "score": 0.8986040985064178
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1436,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4946911024796957
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1439,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6327689431666585
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1466,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4969294845115141
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1473,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3181682283502031
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1475,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2312111895037936
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1483,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7578893839903007
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1489,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32156433709293936
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1491,
+      "y": 0,
+      "pred": 0,
+      "score": 0.35384533944285246
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1493,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3060930254417596
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1502,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3084380484032503
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1510,
+      "y": 1,
+      "pred": 0,
+      "score": 0.42088870461829847
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1511,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28876779956906545
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1512,
+      "y": 1,
+      "pred": 0,
+      "score": 0.3515435820643415
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1525,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4089221925854902
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1539,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32448444650535463
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1541,
+      "y": 0,
+      "pred": 0,
+      "score": 0.43772944340293596
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1549,
+      "y": 1,
+      "pred": 0,
+      "score": 0.4231595118949598
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1552,
+      "y": 1,
+      "pred": 0,
+      "score": 0.4491906870289399
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1553,
+      "y": 1,
+      "pred": 0,
+      "score": 0.430423110209329
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1562,
+      "y": 0,
+      "pred": 0,
+      "score": 0.29494555103625975
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1568,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33552508243766116
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1573,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2910921721905056
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1577,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2820405692623479
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1621,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32448444650535463
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1631,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25249676100351764
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1645,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25121161784998935
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1649,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28795291549851887
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1713,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28485055871578246
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1725,
+      "y": 0,
+      "pred": 0,
+      "score": 0.28676226367460234
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1734,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2981843103019505
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1739,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2703026028054521
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1764,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7738923596146636
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1799,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4818722592773206
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1817,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3132336543578619
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1825,
+      "y": 0,
+      "pred": 0,
+      "score": 0.339668169288743
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1826,
+      "y": 0,
+      "pred": 0,
+      "score": 0.48284463497386326
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1832,
+      "y": 0,
+      "pred": 0,
+      "score": 0.44503442964423945
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1835,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32144409666113566
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1845,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5317314325880684
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1848,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6531637314939188
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1854,
+      "y": 0,
+      "pred": 1,
+      "score": 0.741265113251543
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1884,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4799167117101833
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1887,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6508088781692292
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1891,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5177714289331006
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1901,
+      "y": 0,
+      "pred": 0,
+      "score": 0.36435434301854397
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1907,
+      "y": 0,
+      "pred": 0,
+      "score": 0.4885970506870773
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1909,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7872661293105262
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1923,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5292476752693072
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1935,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5792041535982264
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1946,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5325450942191725
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1955,
+      "y": 0,
+      "pred": 1,
+      "score": 0.7623423012697641
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1967,
+      "y": 0,
+      "pred": 0,
+      "score": 0.45332327408680523
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1979,
+      "y": 0,
+      "pred": 0,
+      "score": 0.44399265485168954
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1980,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6689069054342525
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1994,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6071012110308561
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 1998,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6652793257210227
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "row": 2017,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5472597583742248
+    }
+  ],
+  "search": [
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 0,
+      "pid": 0,
+      "k": 2,
+      "params": {
+        "hidden_layer_sizes": [
+          32
+        ],
+        "activation": "relu",
+        "alpha": 0.0001,
+        "learning_rate_init": 0.001
+      },
+      "auc": 0.3181248128570394,
+      "ap": 0.11306836575362147,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.339895650063702,
+          "ap": 0.12102898423033558,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.316356245829036,
+          "ap": 0.11548154192490687,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.27507128556694777,
+          "ap": 0.10040369126436097,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.2959716071103561,
+          "ap": 0.11108815468462903,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.36332927571515516,
+          "ap": 0.11733945666387502,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 1,
+      "pid": 11,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.001,
+        "activation": "relu"
+      },
+      "auc": 0.4602686443315009,
+      "ap": 0.16584980796232923,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8537659310386584,
+      "inner_metrics": [
+        {
+          "auc": 0.5481708426864041,
+          "ap": 0.18332185927938327,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.449341746041376,
+          "ap": 0.1783726855650966,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.3816659588667112,
+          "ap": 0.15682994623761298,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.46857368197536853,
+          "ap": 0.17055238628835917,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8516483516483516
+        },
+        {
+          "auc": 0.45359099208764453,
+          "ap": 0.14017216244119401,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 2,
+      "pid": 1,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.001,
+        "activation": "tanh"
+      },
+      "auc": 0.714034851156519,
+      "ap": 0.317761545831373,
+      "f1": 0.35440977863791845,
+      "recall": 0.6641509433962265,
+      "precision": 0.2439438813604912,
+      "accuracy": 0.6431916568280206,
+      "inner_metrics": [
+        {
+          "auc": 0.6943820906388399,
+          "ap": 0.28409874908676513,
+          "f1": 0.32038834951456313,
+          "recall": 0.6226415094339622,
+          "precision": 0.21568627450980393,
+          "accuracy": 0.6153846153846154
+        },
+        {
+          "auc": 0.7598434750955531,
+          "ap": 0.3550391552420346,
+          "f1": 0.4088397790055249,
+          "recall": 0.6981132075471698,
+          "precision": 0.2890625,
+          "accuracy": 0.7060439560439561
+        },
+        {
+          "auc": 0.7333009767639386,
+          "ap": 0.35125112288151417,
+          "f1": 0.3878787878787879,
+          "recall": 0.6037735849056604,
+          "precision": 0.2857142857142857,
+          "accuracy": 0.7225274725274725
+        },
+        {
+          "auc": 0.7565673724443365,
+          "ap": 0.37788928970273644,
+          "f1": 0.3510204081632653,
+          "recall": 0.8113207547169812,
+          "precision": 0.22395833333333334,
+          "accuracy": 0.5631868131868132
+        },
+        {
+          "auc": 0.626080340839927,
+          "ap": 0.22052941224381456,
+          "f1": 0.30392156862745096,
+          "recall": 0.5849056603773585,
+          "precision": 0.2052980132450331,
+          "accuracy": 0.6088154269972452
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 3,
+      "pid": 2,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.0001,
+        "activation": "relu"
+      },
+      "auc": 0.5632422848173975,
+      "ap": 0.17242457742304837,
+      "f1": 0.25431885261021947,
+      "recall": 1.0,
+      "precision": 0.14568461841189115,
+      "accuracy": 0.14568461841189115,
+      "inner_metrics": [
+        {
+          "auc": 0.5851786689316265,
+          "ap": 0.16449992260428614,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.5981617424012619,
+          "ap": 0.18062245178182104,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.5288479039009889,
+          "ap": 0.16967321166143648,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.6018928593095917,
+          "ap": 0.1805136513008454,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.502130249543518,
+          "ap": 0.16681364976685284,
+          "f1": 0.2548076923076923,
+          "recall": 1.0,
+          "precision": 0.14600550964187328,
+          "accuracy": 0.14600550964187328
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 4,
+      "pid": 38,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.1,
+        "activation": "relu"
+      },
+      "auc": 0.5625988653020807,
+      "ap": 0.17227081313495146,
+      "f1": 0.25431885261021947,
+      "recall": 1.0,
+      "precision": 0.14568461841189115,
+      "accuracy": 0.14568461841189115,
+      "inner_metrics": [
+        {
+          "auc": 0.5834799490384033,
+          "ap": 0.16394228969440566,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.597676393860341,
+          "ap": 0.18077602000649012,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.5286658981981436,
+          "ap": 0.16961921135240757,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.6015591821877087,
+          "ap": 0.1803271515072302,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.5016129032258065,
+          "ap": 0.16668939311422382,
+          "f1": 0.2548076923076923,
+          "recall": 1.0,
+          "precision": 0.14600550964187328,
+          "accuracy": 0.14600550964187328
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 5,
+      "pid": 18,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.0001,
+        "activation": "tanh"
+      },
+      "auc": 0.2903319549173831,
+      "ap": 0.1016812234308212,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.3116240975550567,
+          "ap": 0.101811833377602,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.24027786203967721,
+          "ap": 0.0927440293482915,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.26663835466844626,
+          "ap": 0.09921050971555388,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.26126918643450825,
+          "ap": 0.09779205262404209,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.3718502738892271,
+          "ap": 0.11684769208861653,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 6,
+      "pid": 54,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.1,
+        "activation": "tanh"
+      },
+      "auc": 0.7189371845479116,
+      "ap": 0.31806621506022714,
+      "f1": 0.028715222399432926,
+      "recall": 0.01509433962264151,
+      "precision": 0.4,
+      "accuracy": 0.8548648321375595,
+      "inner_metrics": [
+        {
+          "auc": 0.6972335133167507,
+          "ap": 0.28846139216930805,
+          "f1": 0.037037037037037035,
+          "recall": 0.018867924528301886,
+          "precision": 1.0,
+          "accuracy": 0.8571428571428571
+        },
+        {
+          "auc": 0.7565067038767215,
+          "ap": 0.3453501356981854,
+          "f1": 0.07017543859649122,
+          "recall": 0.03773584905660377,
+          "precision": 0.5,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.7464053873688044,
+          "ap": 0.35769724261639174,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.7679730631559789,
+          "ap": 0.3766469784676616,
+          "f1": 0.03636363636363636,
+          "recall": 0.018867924528301886,
+          "precision": 0.5,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.6265672550213025,
+          "ap": 0.22217532634958884,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 7,
+      "pid": 20,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.3217655531701284,
+      "ap": 0.1161281267057976,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.34062367287508344,
+          "ap": 0.12299895748986484,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.2926348358915246,
+          "ap": 0.12665922723436873,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.3086210034581084,
+          "ap": 0.12075121823962634,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.28377722501971725,
+          "ap": 0.09755491118482272,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.3831710286062082,
+          "ap": 0.11267631938030535,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 8,
+      "pid": 20,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "tanh"
+      },
+      "auc": 0.7191955935049406,
+      "ap": 0.31876579687329787,
+      "f1": 0.35916821869788007,
+      "recall": 0.5622641509433963,
+      "precision": 0.2688566243194192,
+      "accuracy": 0.7042018587473133,
+      "inner_metrics": [
+        {
+          "auc": 0.6962628162349086,
+          "ap": 0.2911642378343443,
+          "f1": 0.3225806451612903,
+          "recall": 0.5660377358490566,
+          "precision": 0.22556390977443608,
+          "accuracy": 0.6538461538461539
+        },
+        {
+          "auc": 0.7582054237699448,
+          "ap": 0.348938976350883,
+          "f1": 0.40404040404040403,
+          "recall": 0.7547169811320755,
+          "precision": 0.27586206896551724,
+          "accuracy": 0.6758241758241759
+        },
+        {
+          "auc": 0.7474367530182613,
+          "ap": 0.35833407883365653,
+          "f1": 0.39416058394160586,
+          "recall": 0.5094339622641509,
+          "precision": 0.32142857142857145,
+          "accuracy": 0.771978021978022
+        },
+        {
+          "auc": 0.761906206394467,
+          "ap": 0.36779246782975383,
+          "f1": 0.39416058394160586,
+          "recall": 0.5094339622641509,
+          "precision": 0.32142857142857145,
+          "accuracy": 0.771978021978022
+        },
+        {
+          "auc": 0.6321667681071212,
+          "ap": 0.22759922351785167,
+          "f1": 0.2808988764044944,
+          "recall": 0.4716981132075472,
+          "precision": 0.2,
+          "accuracy": 0.6473829201101928
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 9,
+      "pid": 56,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.001,
+        "activation": "relu"
+      },
+      "auc": 0.3227489319396524,
+      "ap": 0.11620280029447823,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.3426864041739974,
+          "ap": 0.12334499245714284,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.29293817872960015,
+          "ap": 0.1266885187344422,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.3085603348904932,
+          "ap": 0.12037813858823998,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.2855366134805557,
+          "ap": 0.09779949459199334,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.3840231284236153,
+          "ap": 0.11280285710057278,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 10,
+      "pid": 37,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "relu"
+      },
+      "auc": 0.7063228976873532,
+      "ap": 0.31355039761803577,
+      "f1": 0.35415119341394297,
+      "recall": 0.5962264150943397,
+      "precision": 0.25324766757817796,
+      "accuracy": 0.6811219083946357,
+      "inner_metrics": [
+        {
+          "auc": 0.700024267427046,
+          "ap": 0.29588678617554076,
+          "f1": 0.3125,
+          "recall": 0.5660377358490566,
+          "precision": 0.2158273381294964,
+          "accuracy": 0.6373626373626373
+        },
+        {
+          "auc": 0.7269611114481587,
+          "ap": 0.34845299364363613,
+          "f1": 0.40522875816993464,
+          "recall": 0.5849056603773585,
+          "precision": 0.31,
+          "accuracy": 0.75
+        },
+        {
+          "auc": 0.7354850451980828,
+          "ap": 0.35253962948384043,
+          "f1": 0.3793103448275862,
+          "recall": 0.6226415094339622,
+          "precision": 0.2727272727272727,
+          "accuracy": 0.7032967032967034
+        },
+        {
+          "auc": 0.7540192926045016,
+          "ap": 0.35850681333954487,
+          "f1": 0.39593908629441626,
+          "recall": 0.7358490566037735,
+          "precision": 0.2708333333333333,
+          "accuracy": 0.6730769230769231
+        },
+        {
+          "auc": 0.6151247717589775,
+          "ap": 0.21236576544761684,
+          "f1": 0.2777777777777778,
+          "recall": 0.4716981132075472,
+          "precision": 0.1968503937007874,
+          "accuracy": 0.6418732782369146
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 11,
+      "pid": 1,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.001,
+        "activation": "tanh"
+      },
+      "auc": 0.33134715532914655,
+      "ap": 0.1086335787796956,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.33328277619365404,
+          "ap": 0.10454786085159547,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.2786203967724322,
+          "ap": 0.09638579096099051,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.3319177334223139,
+          "ap": 0.11023025884086732,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.2982770126797306,
+          "ap": 0.10198941342713977,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.4146378575776019,
+          "ap": 0.13001456981788495,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 12,
+      "pid": 36,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          64,
+          32
+        ],
+        "alpha": 0.0001,
+        "activation": "relu"
+      },
+      "auc": 0.6464544114855384,
+      "ap": 0.2849070052255382,
+      "f1": 0.046511627906976744,
+      "recall": 0.03773584905660378,
+      "precision": 0.06060606060606061,
+      "accuracy": 0.8471725244452518,
+      "inner_metrics": [
+        {
+          "auc": 0.6992355760480495,
+          "ap": 0.29957982813159745,
+          "f1": 0.23255813953488372,
+          "recall": 0.18867924528301888,
+          "precision": 0.30303030303030304,
+          "accuracy": 0.8186813186813187
+        },
+        {
+          "auc": 0.6238852150700722,
+          "ap": 0.3072387477264279,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.6931383850027301,
+          "ap": 0.3457014304308278,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.6586483043135352,
+          "ap": 0.2929326591901231,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.557364576993305,
+          "ap": 0.17908236064871486,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 13,
+      "pid": 9,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.01,
+        "activation": "tanh"
+      },
+      "auc": 0.7138382849974461,
+      "ap": 0.311922309728799,
+      "f1": 0.09567238008561701,
+      "recall": 0.05660377358490566,
+      "precision": 0.33097125097125096,
+      "accuracy": 0.8493567039021584,
+      "inner_metrics": [
+        {
+          "auc": 0.6954134562882971,
+          "ap": 0.2885440884125745,
+          "f1": 0.06896551724137931,
+          "recall": 0.03773584905660377,
+          "precision": 0.4,
+          "accuracy": 0.8516483516483516
+        },
+        {
+          "auc": 0.7538979554692714,
+          "ap": 0.3460379370482803,
+          "f1": 0.1875,
+          "recall": 0.11320754716981132,
+          "precision": 0.5454545454545454,
+          "accuracy": 0.8571428571428571
+        },
+        {
+          "auc": 0.7453740217193472,
+          "ap": 0.3578146661017467,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8516483516483516
+        },
+        {
+          "auc": 0.7521992355760481,
+          "ap": 0.3607986870015138,
+          "f1": 0.16129032258064516,
+          "recall": 0.09433962264150944,
+          "precision": 0.5555555555555556,
+          "accuracy": 0.8571428571428571
+        },
+        {
+          "auc": 0.6223067559342667,
+          "ap": 0.2064161700798796,
+          "f1": 0.06060606060606061,
+          "recall": 0.03773584905660377,
+          "precision": 0.15384615384615385,
+          "accuracy": 0.8292011019283747
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 14,
+      "pid": 29,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.01,
+        "activation": "tanh"
+      },
+      "auc": 0.7180872374861295,
+      "ap": 0.2976344767011313,
+      "f1": 0.35712323700169224,
+      "recall": 0.690566037735849,
+      "precision": 0.2429554457029722,
+      "accuracy": 0.629980625435171,
+      "inner_metrics": [
+        {
+          "auc": 0.7023296729964206,
+          "ap": 0.28105300376525805,
+          "f1": 0.30837004405286345,
+          "recall": 0.660377358490566,
+          "precision": 0.20114942528735633,
+          "accuracy": 0.5686813186813187
+        },
+        {
+          "auc": 0.7554753382272644,
+          "ap": 0.341497526697971,
+          "f1": 0.4088397790055249,
+          "recall": 0.6981132075471698,
+          "precision": 0.2890625,
+          "accuracy": 0.7060439560439561
+        },
+        {
+          "auc": 0.7440393132318146,
+          "ap": 0.3308234736815424,
+          "f1": 0.4093567251461988,
+          "recall": 0.660377358490566,
+          "precision": 0.2966101694915254,
+          "accuracy": 0.7225274725274725
+        },
+        {
+          "auc": 0.7629375720439241,
+          "ap": 0.32786352227030846,
+          "f1": 0.3644067796610169,
+          "recall": 0.8113207547169812,
+          "precision": 0.23497267759562843,
+          "accuracy": 0.5879120879120879
+        },
+        {
+          "auc": 0.6256542909312235,
+          "ap": 0.2069348570905764,
+          "f1": 0.29464285714285715,
+          "recall": 0.6226415094339622,
+          "precision": 0.19298245614035087,
+          "accuracy": 0.5647382920110193
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 15,
+      "pid": 9,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.0001,
+        "activation": "relu"
+      },
+      "auc": 0.48329346168975656,
+      "ap": 0.15799890074951678,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.5157738275799308,
+          "ap": 0.15038681458624398,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.49648122307832315,
+          "ap": 0.18472539384422698,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.39847115209609896,
+          "ap": 0.1254530442998908,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.5410119517078202,
+          "ap": 0.19215440777907639,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.4647291539866099,
+          "ap": 0.13727484323814582,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 16,
+      "pid": 56,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.28433899638532756,
+      "ap": 0.10435449343486078,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.30440453800885764,
+          "ap": 0.10549792067616243,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.2541102954559243,
+          "ap": 0.0944793646195005,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.25335193836073533,
+          "ap": 0.11173657784784394,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.2362737365770794,
+          "ap": 0.09183628766009193,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.37355447352404136,
+          "ap": 0.11822231637070507,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 17,
+      "pid": 11,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "alpha": 0.0001,
+        "activation": "tanh"
+      },
+      "auc": 0.7178532525201918,
+      "ap": 0.31529193257483856,
+      "f1": 0.35864126196047097,
+      "recall": 0.5283018867924528,
+      "precision": 0.275438146067686,
+      "accuracy": 0.7223291859655496,
+      "inner_metrics": [
+        {
+          "auc": 0.7004489474003517,
+          "ap": 0.28579135978461045,
+          "f1": 0.3625,
+          "recall": 0.5471698113207547,
+          "precision": 0.27102803738317754,
+          "accuracy": 0.7197802197802198
+        },
+        {
+          "auc": 0.7617848692592368,
+          "ap": 0.3504158697330043,
+          "f1": 0.3950617283950617,
+          "recall": 0.6037735849056604,
+          "precision": 0.29357798165137616,
+          "accuracy": 0.7307692307692307
+        },
+        {
+          "auc": 0.7379724564703027,
+          "ap": 0.3749084133944901,
+          "f1": 0.36363636363636365,
+          "recall": 0.41509433962264153,
+          "precision": 0.3235294117647059,
+          "accuracy": 0.7884615384615384
+        },
+        {
+          "auc": 0.7687617545349754,
+          "ap": 0.37077486558785105,
+          "f1": 0.4121212121212121,
+          "recall": 0.6415094339622641,
+          "precision": 0.30357142857142855,
+          "accuracy": 0.7335164835164835
+        },
+        {
+          "auc": 0.6202982349360925,
+          "ap": 0.19456915437423702,
+          "f1": 0.2598870056497175,
+          "recall": 0.4339622641509434,
+          "precision": 0.18548387096774194,
+          "accuracy": 0.6391184573002755
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 18,
+      "pid": 18,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.6938221197597525,
+      "ap": 0.28538361275198,
+      "f1": 0.25431885261021947,
+      "recall": 1.0,
+      "precision": 0.14568461841189115,
+      "accuracy": 0.14568461841189115,
+      "inner_metrics": [
+        {
+          "auc": 0.6789722744646,
+          "ap": 0.26061239196503705,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.7465570587878421,
+          "ap": 0.328664922803209,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.715100406479403,
+          "ap": 0.33552190188445674,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.7181035005763514,
+          "ap": 0.2874134723675737,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.6103773584905661,
+          "ap": 0.2147053747396235,
+          "f1": 0.2548076923076923,
+          "recall": 1.0,
+          "precision": 0.14600550964187328,
+          "accuracy": 0.14600550964187328
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 19,
+      "pid": 55,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01,
+        "activation": "relu"
+      },
+      "auc": 0.692546475058369,
+      "ap": 0.2851234277852668,
+      "f1": 0.25431885261021947,
+      "recall": 1.0,
+      "precision": 0.14568461841189115,
+      "accuracy": 0.14568461841189115,
+      "inner_metrics": [
+        {
+          "auc": 0.6773948917066068,
+          "ap": 0.26050108866479826,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.7469817387611479,
+          "ap": 0.32843668659245784,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.7127950009100286,
+          "ap": 0.33494350903229547,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.7176788206030456,
+          "ap": 0.2879745850306913,
+          "f1": 0.2541966426858513,
+          "recall": 1.0,
+          "precision": 0.14560439560439561,
+          "accuracy": 0.14560439560439561
+        },
+        {
+          "auc": 0.6078819233110164,
+          "ap": 0.213761269606091,
+          "f1": 0.2548076923076923,
+          "recall": 1.0,
+          "precision": 0.14600550964187328,
+          "accuracy": 0.14600550964187328
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 20,
+      "pid": 47,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.01,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "tanh"
+      },
+      "auc": 0.7196947196818619,
+      "ap": 0.32149024254293634,
+      "f1": 0.37555467573040574,
+      "recall": 0.6339622641509435,
+      "precision": 0.26939305816294074,
+      "accuracy": 0.6898949535313171,
+      "inner_metrics": [
+        {
+          "auc": 0.6935327306922283,
+          "ap": 0.2937717485460596,
+          "f1": 0.3258426966292135,
+          "recall": 0.5471698113207547,
+          "precision": 0.232,
+          "accuracy": 0.6703296703296703
+        },
+        {
+          "auc": 0.7543226354425772,
+          "ap": 0.36355972784973306,
+          "f1": 0.41836734693877553,
+          "recall": 0.7735849056603774,
+          "precision": 0.2867132867132867,
+          "accuracy": 0.6868131868131868
+        },
+        {
+          "auc": 0.74683006734211,
+          "ap": 0.37339650259202073,
+          "f1": 0.40559440559440557,
+          "recall": 0.5471698113207547,
+          "precision": 0.32222222222222224,
+          "accuracy": 0.7664835164835165
+        },
+        {
+          "auc": 0.7690650973730511,
+          "ap": 0.36724390375019306,
+          "f1": 0.430939226519337,
+          "recall": 0.7358490566037735,
+          "precision": 0.3046875,
+          "accuracy": 0.717032967032967
+        },
+        {
+          "auc": 0.6347230675593427,
+          "ap": 0.2094793299766751,
+          "f1": 0.297029702970297,
+          "recall": 0.5660377358490566,
+          "precision": 0.20134228187919462,
+          "accuracy": 0.6088154269972452
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 21,
+      "pid": 19,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.001,
+        "hidden_layer_sizes": [
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "tanh"
+      },
+      "auc": 0.7173326770690427,
+      "ap": 0.31746501572253893,
+      "f1": 0.3360611839421931,
+      "recall": 0.7509433962264151,
+      "precision": 0.21754989263609956,
+      "accuracy": 0.5667726213180759,
+      "inner_metrics": [
+        {
+          "auc": 0.6966874962082146,
+          "ap": 0.29065125217813176,
+          "f1": 0.31313131313131315,
+          "recall": 0.5849056603773585,
+          "precision": 0.21379310344827587,
+          "accuracy": 0.6263736263736264
+        },
+        {
+          "auc": 0.7523812412788934,
+          "ap": 0.3456369582334011,
+          "f1": 0.37554585152838427,
+          "recall": 0.8113207547169812,
+          "precision": 0.24431818181818182,
+          "accuracy": 0.6071428571428571
+        },
+        {
+          "auc": 0.7473760844506463,
+          "ap": 0.3580451386286105,
+          "f1": 0.323943661971831,
+          "recall": 0.8679245283018868,
+          "precision": 0.19913419913419914,
+          "accuracy": 0.4725274725274725
+        },
+        {
+          "auc": 0.7680944002912091,
+          "ap": 0.3752703160539065,
+          "f1": 0.36123348017621143,
+          "recall": 0.7735849056603774,
+          "precision": 0.23563218390804597,
+          "accuracy": 0.6016483516483516
+        },
+        {
+          "auc": 0.6221241631162506,
+          "ap": 0.21772141351864502,
+          "f1": 0.3064516129032258,
+          "recall": 0.7169811320754716,
+          "precision": 0.19487179487179487,
+          "accuracy": 0.5261707988980716
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 22,
+      "pid": 65,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "relu"
+      },
+      "auc": 0.47252960528247084,
+      "ap": 0.147956247892052,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.8543153815881087,
+      "inner_metrics": [
+        {
+          "auc": 0.49654189164593826,
+          "ap": 0.17175419169834127,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.4665109506764545,
+          "ap": 0.13706585495403192,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.4394224352363041,
+          "ap": 0.15555387012391964,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.49739125159254993,
+          "ap": 0.13968939904729635,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8543956043956044
+        },
+        {
+          "auc": 0.46278149726110773,
+          "ap": 0.1357179236366708,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8539944903581267
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E3",
+      "modelo": "MLP",
+      "fold": 4,
+      "cenario": "S2_Bi_Ca",
+      "folha": "mista",
+      "candidate": 23,
+      "pid": 11,
+      "k": 2,
+      "params": {
+        "learning_rate_init": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "alpha": 0.1,
+        "activation": "tanh"
+      },
+      "auc": 0.6513201088902936,
+      "ap": 0.23366530281651623,
+      "f1": 0.3142177521372152,
+      "recall": 0.47547169811320755,
+      "precision": 0.23568702152628615,
+      "accuracy": 0.697052947052947,
+      "inner_metrics": [
+        {
+          "auc": 0.6410544197051508,
+          "ap": 0.1912508064480477,
+          "f1": 0.28378378378378377,
+          "recall": 0.39622641509433965,
+          "precision": 0.22105263157894736,
+          "accuracy": 0.7087912087912088
+        },
+        {
+          "auc": 0.6849784626584966,
+          "ap": 0.224351950057628,
+          "f1": 0.3246753246753247,
+          "recall": 0.4716981132075472,
+          "precision": 0.24752475247524752,
+          "accuracy": 0.7142857142857143
+        },
+        {
+          "auc": 0.6615300612752533,
+          "ap": 0.23859521218570157,
+          "f1": 0.348993288590604,
+          "recall": 0.49056603773584906,
+          "precision": 0.2708333333333333,
+          "accuracy": 0.7335164835164835
+        },
+        {
+          "auc": 0.6926833707456166,
+          "ap": 0.2969216716368274,
+          "f1": 0.36363636363636365,
+          "recall": 0.6037735849056604,
+          "precision": 0.2601626016260163,
+          "accuracy": 0.6923076923076923
+        },
+        {
+          "auc": 0.5763542300669507,
+          "ap": 0.21720687375437647,
+          "f1": 0.25,
+          "recall": 0.41509433962264153,
+          "precision": 0.17886178861788618,
+          "accuracy": 0.6363636363636364
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ]
+      ]
+    }
+  ]
+}

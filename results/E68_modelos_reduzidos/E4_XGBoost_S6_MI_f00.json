@@ -1,0 +1,4165 @@
+{
+  "metrics": {
+    "protocolo": "E4",
+    "modelo": "XGBoost",
+    "fold": 0,
+    "cenario": "S6_MI",
+    "folha": "Augusto Severo",
+    "auc": 0.5296025952960259,
+    "ap": 0.0754750350191919,
+    "f1": 0.13043478260869565,
+    "recall": 0.3333333333333333,
+    "precision": 0.08108108108108109,
+    "accuracy": 0.726027397260274,
+    "pid": 1,
+    "k": 13,
+    "features": [
+      "MO_PPM",
+      "BI_PPM",
+      "SN_PPM",
+      "NB_PPM",
+      "ZN_PPM",
+      "CU_PPM",
+      "CD_PPM",
+      "CA_PCT",
+      "FE_PCT",
+      "MG_PCT",
+      "PB_PPM",
+      "CO_PPM",
+      "NI_PPM"
+    ],
+    "params": {
+      "subsample": 1.0,
+      "reg_lambda": 0.1,
+      "n_estimators": 100,
+      "max_depth": 2,
+      "learning_rate": 0.01,
+      "colsample_bytree": 1.0
+    },
+    "candidate": 21,
+    "fit_seconds": 0.03222208400075033,
+    "predict_seconds": 0.0006501660009234911
+  },
+  "predictions": [
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 202,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5198075175285339
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 203,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 204,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 205,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5198075175285339
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 206,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3511294722557068
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 207,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 208,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 209,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 210,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3511294722557068
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 211,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5455344319343567
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 212,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 213,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 214,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5004572868347168
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 215,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 216,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 217,
+      "y": 0,
+      "pred": 0,
+      "score": 0.491256982088089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 218,
+      "y": 0,
+      "pred": 0,
+      "score": 0.491256982088089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 219,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 220,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3511294722557068
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 221,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 222,
+      "y": 0,
+      "pred": 0,
+      "score": 0.362667053937912
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 223,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32077500224113464
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 224,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3343992829322815
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 225,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33614015579223633
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 226,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 227,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 228,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 229,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 230,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 231,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 232,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 233,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 234,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 235,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25632548332214355
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 236,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 237,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 238,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2691989541053772
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 239,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 240,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 241,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 242,
+      "y": 1,
+      "pred": 0,
+      "score": 0.2159530073404312
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 243,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 244,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 245,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 246,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 247,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 248,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 249,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 250,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 251,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20491185784339905
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 252,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 253,
+      "y": 0,
+      "pred": 0,
+      "score": 0.491256982088089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 254,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 255,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5150774717330933
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 256,
+      "y": 0,
+      "pred": 0,
+      "score": 0.362667053937912
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 257,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 258,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 259,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25632548332214355
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 260,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33614015579223633
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 261,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 262,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 263,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3511294722557068
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 264,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 265,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 266,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20491185784339905
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 267,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20491185784339905
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 268,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 269,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 270,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20364215970039368
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 271,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20364215970039368
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 272,
+      "y": 1,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 273,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20364215970039368
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 274,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 275,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 276,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 277,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20364215970039368
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 278,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 279,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 280,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 281,
+      "y": 0,
+      "pred": 0,
+      "score": 0.25632548332214355
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 282,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20364215970039368
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 283,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20364215970039368
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 284,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6192918419837952
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 285,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 286,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 287,
+      "y": 0,
+      "pred": 0,
+      "score": 0.20364215970039368
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 288,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 289,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 290,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 291,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 292,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 293,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 294,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 295,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 296,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5455344319343567
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 297,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 298,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6056340336799622
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 299,
+      "y": 1,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 300,
+      "y": 1,
+      "pred": 1,
+      "score": 0.5099114775657654
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 301,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 302,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 303,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 304,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 305,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 306,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5099114775657654
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 307,
+      "y": 0,
+      "pred": 0,
+      "score": 0.491256982088089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 308,
+      "y": 0,
+      "pred": 0,
+      "score": 0.29685160517692566
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 309,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2707384526729584
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 310,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 311,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3511294722557068
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 312,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32077500224113464
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 313,
+      "y": 0,
+      "pred": 0,
+      "score": 0.362667053937912
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 314,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3511294722557068
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 315,
+      "y": 0,
+      "pred": 0,
+      "score": 0.491256982088089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 316,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 317,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6072764992713928
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 318,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5198075175285339
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 319,
+      "y": 0,
+      "pred": 0,
+      "score": 0.491256982088089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 320,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 321,
+      "y": 0,
+      "pred": 0,
+      "score": 0.45314648747444153
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 322,
+      "y": 0,
+      "pred": 0,
+      "score": 0.491256982088089
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 323,
+      "y": 0,
+      "pred": 0,
+      "score": 0.29685160517692566
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 324,
+      "y": 0,
+      "pred": 0,
+      "score": 0.38896048069000244
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 325,
+      "y": 0,
+      "pred": 0,
+      "score": 0.33614015579223633
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 326,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 327,
+      "y": 0,
+      "pred": 0,
+      "score": 0.37816545367240906
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 328,
+      "y": 1,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 329,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 330,
+      "y": 0,
+      "pred": 0,
+      "score": 0.3511294722557068
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 331,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5198075175285339
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 332,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 333,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5455344319343567
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 334,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5455344319343567
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 335,
+      "y": 0,
+      "pred": 0,
+      "score": 0.36086347699165344
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 336,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 337,
+      "y": 0,
+      "pred": 1,
+      "score": 0.6243045330047607
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 338,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 339,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5455344319343567
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 340,
+      "y": 0,
+      "pred": 1,
+      "score": 0.5198075175285339
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 341,
+      "y": 0,
+      "pred": 0,
+      "score": 0.2578173279762268
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 342,
+      "y": 1,
+      "pred": 0,
+      "score": 0.362667053937912
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 343,
+      "y": 1,
+      "pred": 0,
+      "score": 0.32077500224113464
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 344,
+      "y": 0,
+      "pred": 0,
+      "score": 0.32077500224113464
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 345,
+      "y": 0,
+      "pred": 0,
+      "score": 0.39081859588623047
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 346,
+      "y": 0,
+      "pred": 0,
+      "score": 0.362667053937912
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "row": 347,
+      "y": 1,
+      "pred": 0,
+      "score": 0.2952237129211426
+    }
+  ],
+  "search": [
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 0,
+      "pid": 0,
+      "k": 1,
+      "params": {
+        "n_estimators": 100,
+        "max_depth": null,
+        "learning_rate": null,
+        "subsample": null,
+        "colsample_bytree": null,
+        "reg_lambda": null
+      },
+      "auc": 0.6701777611091452,
+      "ap": 0.25129466651132,
+      "f1": 0.09163390444658388,
+      "recall": 0.05407237561080408,
+      "precision": 0.3934343434343434,
+      "accuracy": 0.8517166170184364,
+      "inner_metrics": [
+        {
+          "auc": 0.7655529953917051,
+          "ap": 0.1728958282728236,
+          "f1": 0.1111111111111111,
+          "recall": 0.07142857142857142,
+          "precision": 0.25,
+          "accuracy": 0.9389312977099237
+        },
+        {
+          "auc": 0.7313495921213914,
+          "ap": 0.2553619494397325,
+          "f1": 0.03225806451612903,
+          "recall": 0.01694915254237288,
+          "precision": 0.3333333333333333,
+          "accuracy": 0.8695652173913043
+        },
+        {
+          "auc": 0.6026074360212458,
+          "ap": 0.2658839105724702,
+          "f1": 0.0975609756097561,
+          "recall": 0.05263157894736842,
+          "precision": 0.6666666666666666,
+          "accuracy": 0.85546875
+        },
+        {
+          "auc": 0.6247875514597576,
+          "ap": 0.31383625580305446,
+          "f1": 0.15841584158415842,
+          "recall": 0.0963855421686747,
+          "precision": 0.4444444444444444,
+          "accuracy": 0.7885572139303483
+        },
+        {
+          "auc": 0.6265912305516266,
+          "ap": 0.24849538846851926,
+          "f1": 0.058823529411764705,
+          "recall": 0.03296703296703297,
+          "precision": 0.2727272727272727,
+          "accuracy": 0.806060606060606
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 1,
+      "pid": 10,
+      "k": 3,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 10,
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6612563914494742,
+      "ap": 0.2519328606446039,
+      "f1": 0.24907079682749989,
+      "recall": 0.3088915641391378,
+      "precision": 0.22415851698837524,
+      "accuracy": 0.7549371230935107,
+      "inner_metrics": [
+        {
+          "auc": 0.6706509216589861,
+          "ap": 0.11837721425970922,
+          "f1": 0.05714285714285714,
+          "recall": 0.07142857142857142,
+          "precision": 0.047619047619047616,
+          "accuracy": 0.8740458015267175
+        },
+        {
+          "auc": 0.6683714442706792,
+          "ap": 0.2366745779350513,
+          "f1": 0.2413793103448276,
+          "recall": 0.23728813559322035,
+          "precision": 0.24561403508771928,
+          "accuracy": 0.808695652173913
+        },
+        {
+          "auc": 0.6782955094157411,
+          "ap": 0.29344034524577417,
+          "f1": 0.3333333333333333,
+          "recall": 0.6052631578947368,
+          "precision": 0.23,
+          "accuracy": 0.640625
+        },
+        {
+          "auc": 0.6932998451486196,
+          "ap": 0.3605585908816246,
+          "f1": 0.4069767441860465,
+          "recall": 0.42168674698795183,
+          "precision": 0.39325842696629215,
+          "accuracy": 0.746268656716418
+        },
+        {
+          "auc": 0.5956642367533458,
+          "ap": 0.2506135749008601,
+          "f1": 0.20652173913043478,
+          "recall": 0.2087912087912088,
+          "precision": 0.20430107526881722,
+          "accuracy": 0.705050505050505
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 2,
+      "pid": 45,
+      "k": 13,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 1,
+        "n_estimators": 100,
+        "max_depth": 3,
+        "learning_rate": 0.3,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6049362836037766,
+      "ap": 0.2299299144533223,
+      "f1": 0.10937480355939115,
+      "recall": 0.07542857709769782,
+      "precision": 0.26581196581196587,
+      "accuracy": 0.8356664005607591,
+      "inner_metrics": [
+        {
+          "auc": 0.5506912442396313,
+          "ap": 0.07335919182434956,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9312977099236641
+        },
+        {
+          "auc": 0.5755949110275159,
+          "ap": 0.19691789765123136,
+          "f1": 0.06349206349206349,
+          "recall": 0.03389830508474576,
+          "precision": 0.5,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.6114196040560115,
+          "ap": 0.22982693456626355,
+          "f1": 0.08,
+          "recall": 0.05263157894736842,
+          "precision": 0.16666666666666666,
+          "accuracy": 0.8203125
+        },
+        {
+          "auc": 0.6952826981908826,
+          "ap": 0.38839235430665536,
+          "f1": 0.2459016393442623,
+          "recall": 0.18072289156626506,
+          "precision": 0.38461538461538464,
+          "accuracy": 0.7711442786069652
+        },
+        {
+          "auc": 0.5916929605048417,
+          "ap": 0.26115319391811165,
+          "f1": 0.15748031496062992,
+          "recall": 0.10989010989010989,
+          "precision": 0.2777777777777778,
+          "accuracy": 0.7838383838383839
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 3,
+      "pid": 56,
+      "k": 3,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 10,
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.01,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6614513788546472,
+      "ap": 0.2531120860952318,
+      "f1": 0.2947829273115937,
+      "recall": 0.6260634542955621,
+      "precision": 0.2027286752371892,
+      "accuracy": 0.5868786578968522,
+      "inner_metrics": [
+        {
+          "auc": 0.6296082949308756,
+          "ap": 0.08716937835625796,
+          "f1": 0.14953271028037382,
+          "recall": 0.5714285714285714,
+          "precision": 0.08602150537634409,
+          "accuracy": 0.6526717557251909
+        },
+        {
+          "auc": 0.665518407371402,
+          "ap": 0.22919820907425587,
+          "f1": 0.23809523809523808,
+          "recall": 0.3389830508474576,
+          "precision": 0.1834862385321101,
+          "accuracy": 0.7217391304347827
+        },
+        {
+          "auc": 0.6604297440849831,
+          "ap": 0.32548250915201804,
+          "f1": 0.28451882845188287,
+          "recall": 0.8947368421052632,
+          "precision": 0.1691542288557214,
+          "accuracy": 0.33203125
+        },
+        {
+          "auc": 0.7053480379197039,
+          "ap": 0.346587645583371,
+          "f1": 0.43283582089552236,
+          "recall": 0.6987951807228916,
+          "precision": 0.31351351351351353,
+          "accuracy": 0.6218905472636815
+        },
+        {
+          "auc": 0.6463524099662714,
+          "ap": 0.2771226883102561,
+          "f1": 0.36893203883495146,
+          "recall": 0.6263736263736264,
+          "precision": 0.26146788990825687,
+          "accuracy": 0.6060606060606061
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 4,
+      "pid": 45,
+      "k": 5,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 7,
+        "learning_rate": 0.01,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6084367000464642,
+      "ap": 0.21907716492461082,
+      "f1": 0.0858543521751069,
+      "recall": 0.05325892683673494,
+      "precision": 0.24362318840579705,
+      "accuracy": 0.8417149907783144,
+      "inner_metrics": [
+        {
+          "auc": 0.5601958525345623,
+          "ap": 0.06581030897874923,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9312977099236641
+        },
+        {
+          "auc": 0.5677332093495076,
+          "ap": 0.1934941304423779,
+          "f1": 0.06153846153846154,
+          "recall": 0.03389830508474576,
+          "precision": 0.3333333333333333,
+          "accuracy": 0.8673913043478261
+        },
+        {
+          "auc": 0.6360453887011106,
+          "ap": 0.2397116467355932,
+          "f1": 0.125,
+          "recall": 0.07894736842105263,
+          "precision": 0.3,
+          "accuracy": 0.8359375
+        },
+        {
+          "auc": 0.6797975601465424,
+          "ap": 0.35293034109951654,
+          "f1": 0.18867924528301888,
+          "recall": 0.12048192771084337,
+          "precision": 0.43478260869565216,
+          "accuracy": 0.7860696517412935
+        },
+        {
+          "auc": 0.5984114895005984,
+          "ap": 0.24343939736681722,
+          "f1": 0.05405405405405406,
+          "recall": 0.03296703296703297,
+          "precision": 0.15,
+          "accuracy": 0.7878787878787878
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 5,
+      "pid": 9,
+      "k": 2,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 10,
+        "n_estimators": 100,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6647205878695385,
+      "ap": 0.24776042659257244,
+      "f1": 0.05990697674418605,
+      "recall": 0.03443107304870145,
+      "precision": 0.24549019607843134,
+      "accuracy": 0.8500371356374625,
+      "inner_metrics": [
+        {
+          "auc": 0.6487615207373272,
+          "ap": 0.10721522436518952,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9389312977099237
+        },
+        {
+          "auc": 0.7388308888794962,
+          "ap": 0.2550300295133836,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8695652173913043
+        },
+        {
+          "auc": 0.635985031385804,
+          "ap": 0.3029199914678719,
+          "f1": 0.13953488372093023,
+          "recall": 0.07894736842105263,
+          "precision": 0.6,
+          "accuracy": 0.85546875
+        },
+        {
+          "auc": 0.6822336367413226,
+          "ap": 0.3176388880297255,
+          "f1": 0.1,
+          "recall": 0.060240963855421686,
+          "precision": 0.29411764705882354,
+          "accuracy": 0.7761194029850746
+        },
+        {
+          "auc": 0.6177918616037428,
+          "ap": 0.25599799958669184,
+          "f1": 0.06,
+          "recall": 0.03296703296703297,
+          "precision": 0.3333333333333333,
+          "accuracy": 0.8101010101010101
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 6,
+      "pid": 11,
+      "k": 3,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 10,
+        "n_estimators": 200,
+        "max_depth": 2,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6785770806299168,
+      "ap": 0.2600523773546508,
+      "f1": 0.3101702377603241,
+      "recall": 0.65428030263214,
+      "precision": 0.2095449523167768,
+      "accuracy": 0.5949436268265302,
+      "inner_metrics": [
+        {
+          "auc": 0.6947004608294932,
+          "ap": 0.10657068052637128,
+          "f1": 0.17777777777777778,
+          "recall": 0.5714285714285714,
+          "precision": 0.10526315789473684,
+          "accuracy": 0.7175572519083969
+        },
+        {
+          "auc": 0.6776279639883342,
+          "ap": 0.2369414155193454,
+          "f1": 0.27586206896551724,
+          "recall": 0.4745762711864407,
+          "precision": 0.19444444444444445,
+          "accuracy": 0.6804347826086956
+        },
+        {
+          "auc": 0.653247223563496,
+          "ap": 0.333989050132424,
+          "f1": 0.2794759825327511,
+          "recall": 0.8421052631578947,
+          "precision": 0.16753926701570682,
+          "accuracy": 0.35546875
+        },
+        {
+          "auc": 0.702515390716471,
+          "ap": 0.3329443343850531,
+          "f1": 0.4295774647887324,
+          "recall": 0.7349397590361446,
+          "precision": 0.3034825870646766,
+          "accuracy": 0.5970149253731343
+        },
+        {
+          "auc": 0.6647943640517897,
+          "ap": 0.2898164062100603,
+          "f1": 0.3881578947368421,
+          "recall": 0.6483516483516484,
+          "precision": 0.27699530516431925,
+          "accuracy": 0.6242424242424243
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 7,
+      "pid": 2,
+      "k": 13,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 1,
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.3,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.5755080947802265,
+      "ap": 0.21249601601584756,
+      "f1": 0.2623894799750313,
+      "recall": 0.5651927567934145,
+      "precision": 0.17617561433847198,
+      "accuracy": 0.5512235775012886,
+      "inner_metrics": [
+        {
+          "auc": 0.5141129032258065,
+          "ap": 0.06419100531568178,
+          "f1": 0.11428571428571428,
+          "recall": 0.42857142857142855,
+          "precision": 0.06593406593406594,
+          "accuracy": 0.6450381679389313
+        },
+        {
+          "auc": 0.4832833171309016,
+          "ap": 0.12063308137755095,
+          "f1": 0.16730038022813687,
+          "recall": 0.3728813559322034,
+          "precision": 0.10784313725490197,
+          "accuracy": 0.5239130434782608
+        },
+        {
+          "auc": 0.6081603090294544,
+          "ap": 0.23818036648748228,
+          "f1": 0.27884615384615385,
+          "recall": 0.7631578947368421,
+          "precision": 0.17058823529411765,
+          "accuracy": 0.4140625
+        },
+        {
+          "auc": 0.7056690712694036,
+          "ap": 0.3873390309658573,
+          "f1": 0.45454545454545453,
+          "recall": 0.7228915662650602,
+          "precision": 0.3314917127071823,
+          "accuracy": 0.6417910447761194
+        },
+        {
+          "auc": 0.5663148732455663,
+          "ap": 0.2521365959326654,
+          "f1": 0.296969696969697,
+          "recall": 0.5384615384615384,
+          "precision": 0.20502092050209206,
+          "accuracy": 0.5313131313131313
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 8,
+      "pid": 46,
+      "k": 5,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 0.1,
+        "n_estimators": 500,
+        "max_depth": 2,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6670995812150784,
+      "ap": 0.27213425999505525,
+      "f1": 0.29998378064281833,
+      "recall": 0.5322490617300544,
+      "precision": 0.2235647311889417,
+      "accuracy": 0.6593810597645016,
+      "inner_metrics": [
+        {
+          "auc": 0.6563940092165899,
+          "ap": 0.11271279750310878,
+          "f1": 0.15789473684210525,
+          "recall": 0.42857142857142855,
+          "precision": 0.0967741935483871,
+          "accuracy": 0.7557251908396947
+        },
+        {
+          "auc": 0.6835242402468406,
+          "ap": 0.25556755535169373,
+          "f1": 0.2459016393442623,
+          "recall": 0.2542372881355932,
+          "precision": 0.23809523809523808,
+          "accuracy": 0.8
+        },
+        {
+          "auc": 0.6597658136166105,
+          "ap": 0.33132633763402297,
+          "f1": 0.2885572139303483,
+          "recall": 0.7631578947368421,
+          "precision": 0.17791411042944785,
+          "accuracy": 0.44140625
+        },
+        {
+          "auc": 0.7226460701741133,
+          "ap": 0.3929386009317483,
+          "f1": 0.47540983606557374,
+          "recall": 0.6987951807228916,
+          "precision": 0.36024844720496896,
+          "accuracy": 0.681592039800995
+        },
+        {
+          "auc": 0.6131677728212381,
+          "ap": 0.26812600855470226,
+          "f1": 0.3321554770318021,
+          "recall": 0.5164835164835165,
+          "precision": 0.24479166666666666,
+          "accuracy": 0.6181818181818182
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 9,
+      "pid": 64,
+      "k": 3,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 10,
+        "n_estimators": 500,
+        "max_depth": 5,
+        "learning_rate": 0.3,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6374501215292305,
+      "ap": 0.2382262200821177,
+      "f1": 0.2237486913957502,
+      "recall": 0.21361825732708012,
+      "precision": 0.2566892178899865,
+      "accuracy": 0.7953336542250155,
+      "inner_metrics": [
+        {
+          "auc": 0.6019585253456221,
+          "ap": 0.09216376989488129,
+          "f1": 0.09090909090909091,
+          "recall": 0.14285714285714285,
+          "precision": 0.06666666666666667,
+          "accuracy": 0.8473282442748091
+        },
+        {
+          "auc": 0.642208039223974,
+          "ap": 0.22753555361619346,
+          "f1": 0.18181818181818182,
+          "recall": 0.13559322033898305,
+          "precision": 0.27586206896551724,
+          "accuracy": 0.8434782608695652
+        },
+        {
+          "auc": 0.6563254466441333,
+          "ap": 0.2893618304048735,
+          "f1": 0.2962962962962963,
+          "recall": 0.3157894736842105,
+          "precision": 0.27906976744186046,
+          "accuracy": 0.77734375
+        },
+        {
+          "auc": 0.6787589228386901,
+          "ap": 0.3394766851471767,
+          "f1": 0.3235294117647059,
+          "recall": 0.26506024096385544,
+          "precision": 0.41509433962264153,
+          "accuracy": 0.7711442786069652
+        },
+        {
+          "auc": 0.607999673593733,
+          "ap": 0.24259326134746356,
+          "f1": 0.2261904761904762,
+          "recall": 0.2087912087912088,
+          "precision": 0.24675324675324675,
+          "accuracy": 0.7373737373737373
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 10,
+      "pid": 54,
+      "k": 5,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 10,
+        "n_estimators": 200,
+        "max_depth": 5,
+        "learning_rate": 0.01,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6488595528151594,
+      "ap": 0.2577051200257371,
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "accuracy": 0.855912094080208,
+      "inner_metrics": [
+        {
+          "auc": 0.6512096774193549,
+          "ap": 0.09522131588188483,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.5977429308085718,
+          "ap": 0.2245955754764476,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.6601883148237566,
+          "ap": 0.3058512609545685,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.7010990671148545,
+          "ap": 0.3852891706363259,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.7935323383084577
+        },
+        {
+          "auc": 0.634057773909259,
+          "ap": 0.2775682771794585,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 11,
+      "pid": 10,
+      "k": 3,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 200,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6756394273329552,
+      "ap": 0.27678704871215987,
+      "f1": 0.2920846889191834,
+      "recall": 0.4580605469785741,
+      "precision": 0.22515668605331682,
+      "accuracy": 0.6981059252091882,
+      "inner_metrics": [
+        {
+          "auc": 0.6900921658986174,
+          "ap": 0.10957620764441617,
+          "f1": 0.14035087719298245,
+          "recall": 0.2857142857142857,
+          "precision": 0.09302325581395349,
+          "accuracy": 0.8129770992366412
+        },
+        {
+          "auc": 0.6807557377742086,
+          "ap": 0.28267010605264975,
+          "f1": 0.25,
+          "recall": 0.288135593220339,
+          "precision": 0.22077922077922077,
+          "accuracy": 0.7782608695652173
+        },
+        {
+          "auc": 0.6726219217769194,
+          "ap": 0.34628332237620707,
+          "f1": 0.3218390804597701,
+          "recall": 0.7368421052631579,
+          "precision": 0.20588235294117646,
+          "accuracy": 0.5390625
+        },
+        {
+          "auc": 0.6938286059598897,
+          "ap": 0.36138260549118545,
+          "f1": 0.4095238095238095,
+          "recall": 0.5180722891566265,
+          "precision": 0.33858267716535434,
+          "accuracy": 0.6915422885572139
+        },
+        {
+          "auc": 0.6408987052551409,
+          "ap": 0.2840230019963409,
+          "f1": 0.3387096774193548,
+          "recall": 0.46153846153846156,
+          "precision": 0.267515923566879,
+          "accuracy": 0.6686868686868687
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 12,
+      "pid": 19,
+      "k": 2,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 2,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6862901011584894,
+      "ap": 0.2668685833450922,
+      "f1": 0.3100961471388012,
+      "recall": 0.6156089238191063,
+      "precision": 0.2142598955800039,
+      "accuracy": 0.620710678191691,
+      "inner_metrics": [
+        {
+          "auc": 0.7164458525345623,
+          "ap": 0.13703711496997478,
+          "f1": 0.21052631578947367,
+          "recall": 0.5714285714285714,
+          "precision": 0.12903225806451613,
+          "accuracy": 0.7709923664122137
+        },
+        {
+          "auc": 0.7190498330445074,
+          "ap": 0.24820258190248856,
+          "f1": 0.2943722943722944,
+          "recall": 0.576271186440678,
+          "precision": 0.19767441860465115,
+          "accuracy": 0.6456521739130435
+        },
+        {
+          "auc": 0.6455818445195558,
+          "ap": 0.2982717586008471,
+          "f1": 0.2843601895734597,
+          "recall": 0.7894736842105263,
+          "precision": 0.17341040462427745,
+          "accuracy": 0.41015625
+        },
+        {
+          "auc": 0.7079918419760546,
+          "ap": 0.35948558279159565,
+          "f1": 0.4048582995951417,
+          "recall": 0.6024096385542169,
+          "precision": 0.3048780487804878,
+          "accuracy": 0.6343283582089553
+        },
+        {
+          "auc": 0.6423811337177674,
+          "ap": 0.29134587846055515,
+          "f1": 0.3563636363636364,
+          "recall": 0.5384615384615384,
+          "precision": 0.266304347826087,
+          "accuracy": 0.6424242424242425
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 13,
+      "pid": 46,
+      "k": 2,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6507150328529947,
+      "ap": 0.2451636261645423,
+      "f1": 0.26433557655400397,
+      "recall": 0.292318404594449,
+      "precision": 0.26182247223845706,
+      "accuracy": 0.7836719699021212,
+      "inner_metrics": [
+        {
+          "auc": 0.6651785714285714,
+          "ap": 0.12938217244795963,
+          "f1": 0.21739130434782608,
+          "recall": 0.35714285714285715,
+          "precision": 0.15625,
+          "accuracy": 0.8625954198473282
+        },
+        {
+          "auc": 0.6824886935204363,
+          "ap": 0.23924720165031907,
+          "f1": 0.23853211009174313,
+          "recall": 0.22033898305084745,
+          "precision": 0.26,
+          "accuracy": 0.8195652173913044
+        },
+        {
+          "auc": 0.6235514244326412,
+          "ap": 0.2839724039957402,
+          "f1": 0.2916666666666667,
+          "recall": 0.3684210526315789,
+          "precision": 0.2413793103448276,
+          "accuracy": 0.734375
+        },
+        {
+          "auc": 0.6476186879178155,
+          "ap": 0.300909570864736,
+          "f1": 0.28169014084507044,
+          "recall": 0.24096385542168675,
+          "precision": 0.3389830508474576,
+          "accuracy": 0.746268656716418
+        },
+        {
+          "auc": 0.6347377869655098,
+          "ap": 0.2723067818639565,
+          "f1": 0.29239766081871343,
+          "recall": 0.27472527472527475,
+          "precision": 0.3125,
+          "accuracy": 0.7555555555555555
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 14,
+      "pid": 47,
+      "k": 7,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 10,
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.5959178878835025,
+      "ap": 0.23958082595990335,
+      "f1": 0.2691946344588742,
+      "recall": 0.5550149505492734,
+      "precision": 0.1865641736287082,
+      "accuracy": 0.5811357015379959,
+      "inner_metrics": [
+        {
+          "auc": 0.5368663594470046,
+          "ap": 0.07661050874690226,
+          "f1": 0.11965811965811966,
+          "recall": 0.5,
+          "precision": 0.06796116504854369,
+          "accuracy": 0.6068702290076335
+        },
+        {
+          "auc": 0.5052200008453444,
+          "ap": 0.1660181948902103,
+          "f1": 0.18823529411764706,
+          "recall": 0.2711864406779661,
+          "precision": 0.14414414414414414,
+          "accuracy": 0.7
+        },
+        {
+          "auc": 0.6275953645581843,
+          "ap": 0.2997368696220122,
+          "f1": 0.2616822429906542,
+          "recall": 0.7368421052631579,
+          "precision": 0.1590909090909091,
+          "accuracy": 0.3828125
+        },
+        {
+          "auc": 0.7049136986818749,
+          "ap": 0.3919168423155663,
+          "f1": 0.43478260869565216,
+          "recall": 0.6626506024096386,
+          "precision": 0.3235294117647059,
+          "accuracy": 0.6442786069651741
+        },
+        {
+          "auc": 0.604994015885105,
+          "ap": 0.2636217142248257,
+          "f1": 0.3416149068322981,
+          "recall": 0.6043956043956044,
+          "precision": 0.23809523809523808,
+          "accuracy": 0.5717171717171717
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CA_PCT"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CD_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 15,
+      "pid": 11,
+      "k": 1,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 200,
+        "max_depth": 2,
+        "learning_rate": 0.3,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6878357177697378,
+      "ap": 0.2659219219127464,
+      "f1": 0.30997752478355706,
+      "recall": 0.5920347120609365,
+      "precision": 0.2204587957583966,
+      "accuracy": 0.64184381163771,
+      "inner_metrics": [
+        {
+          "auc": 0.7589285714285714,
+          "ap": 0.1522141035652586,
+          "f1": 0.21176470588235294,
+          "recall": 0.6428571428571429,
+          "precision": 0.1267605633802817,
+          "accuracy": 0.7442748091603053
+        },
+        {
+          "auc": 0.7340546937740395,
+          "ap": 0.3134633149452842,
+          "f1": 0.3333333333333333,
+          "recall": 0.559322033898305,
+          "precision": 0.23741007194244604,
+          "accuracy": 0.7130434782608696
+        },
+        {
+          "auc": 0.6626629647513278,
+          "ap": 0.2763161254114212,
+          "f1": 0.29,
+          "recall": 0.7631578947368421,
+          "precision": 0.17901234567901234,
+          "accuracy": 0.4453125
+        },
+        {
+          "auc": 0.6438984779242362,
+          "ap": 0.3367246216560369,
+          "f1": 0.3884297520661157,
+          "recall": 0.5662650602409639,
+          "precision": 0.29559748427672955,
+          "accuracy": 0.6318407960199005
+        },
+        {
+          "auc": 0.6396338809705145,
+          "ap": 0.25089144398573093,
+          "f1": 0.3263598326359833,
+          "recall": 0.42857142857142855,
+          "precision": 0.2635135135135135,
+          "accuracy": 0.6747474747474748
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ],
+        [
+          "BI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 16,
+      "pid": 46,
+      "k": 7,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 1,
+        "n_estimators": 100,
+        "max_depth": 5,
+        "learning_rate": 0.3,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.5873366611473931,
+      "ap": 0.22452085300702024,
+      "f1": 0.2122219383060413,
+      "recall": 0.20043751482978506,
+      "precision": 0.2423064208241769,
+      "accuracy": 0.8002167735825043,
+      "inner_metrics": [
+        {
+          "auc": 0.4732142857142857,
+          "ap": 0.05650953190208531,
+          "f1": 0.06896551724137931,
+          "recall": 0.07142857142857142,
+          "precision": 0.06666666666666667,
+          "accuracy": 0.8969465648854962
+        },
+        {
+          "auc": 0.6031108669005452,
+          "ap": 0.2259008536196066,
+          "f1": 0.13636363636363635,
+          "recall": 0.1016949152542373,
+          "precision": 0.20689655172413793,
+          "accuracy": 0.8347826086956521
+        },
+        {
+          "auc": 0.5902945436986964,
+          "ap": 0.24436159928555712,
+          "f1": 0.2826086956521739,
+          "recall": 0.34210526315789475,
+          "precision": 0.24074074074074073,
+          "accuracy": 0.7421875
+        },
+        {
+          "auc": 0.6813083053215999,
+          "ap": 0.34620962562181956,
+          "f1": 0.34532374100719426,
+          "recall": 0.2891566265060241,
+          "precision": 0.42857142857142855,
+          "accuracy": 0.7736318407960199
+        },
+        {
+          "auc": 0.5887553041018387,
+          "ap": 0.24962265460603256,
+          "f1": 0.22784810126582278,
+          "recall": 0.1978021978021978,
+          "precision": 0.26865671641791045,
+          "accuracy": 0.7535353535353535
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CA_PCT"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CD_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 17,
+      "pid": 47,
+      "k": 3,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 200,
+        "max_depth": 7,
+        "learning_rate": 0.05,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6341131087578,
+      "ap": 0.23704832024272576,
+      "f1": 0.2876236508909883,
+      "recall": 0.6104487904859777,
+      "precision": 0.19824932140248455,
+      "accuracy": 0.5838926302223633,
+      "inner_metrics": [
+        {
+          "auc": 0.6356566820276498,
+          "ap": 0.08750662272690657,
+          "f1": 0.15,
+          "recall": 0.6428571428571429,
+          "precision": 0.08490566037735849,
+          "accuracy": 0.6106870229007634
+        },
+        {
+          "auc": 0.6237795342153092,
+          "ap": 0.19915198595303168,
+          "f1": 0.2561576354679803,
+          "recall": 0.4406779661016949,
+          "precision": 0.18055555555555555,
+          "accuracy": 0.6717391304347826
+        },
+        {
+          "auc": 0.6355625301786578,
+          "ap": 0.2853138062430126,
+          "f1": 0.29107981220657275,
+          "recall": 0.8157894736842105,
+          "precision": 0.17714285714285713,
+          "accuracy": 0.41015625
+        },
+        {
+          "auc": 0.691449182309174,
+          "ap": 0.3738876845948865,
+          "f1": 0.42677824267782427,
+          "recall": 0.6144578313253012,
+          "precision": 0.3269230769230769,
+          "accuracy": 0.6592039800995025
+        },
+        {
+          "auc": 0.5841176150582091,
+          "ap": 0.23938150169579148,
+          "f1": 0.3141025641025641,
+          "recall": 0.5384615384615384,
+          "precision": 0.22171945701357465,
+          "accuracy": 0.5676767676767677
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 18,
+      "pid": 28,
+      "k": 7,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 10,
+        "n_estimators": 100,
+        "max_depth": 5,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6679601162516537,
+      "ap": 0.27118122403415007,
+      "f1": 0.2890804542257361,
+      "recall": 0.34120063593425376,
+      "precision": 0.27030763505970706,
+      "accuracy": 0.7799899714997011,
+      "inner_metrics": [
+        {
+          "auc": 0.6716589861751152,
+          "ap": 0.11573209691827027,
+          "f1": 0.15384615384615385,
+          "recall": 0.21428571428571427,
+          "precision": 0.12,
+          "accuracy": 0.8740458015267175
+        },
+        {
+          "auc": 0.6780083689082379,
+          "ap": 0.24291208448192272,
+          "f1": 0.18947368421052632,
+          "recall": 0.15254237288135594,
+          "precision": 0.25,
+          "accuracy": 0.8326086956521739
+        },
+        {
+          "auc": 0.6712940608401738,
+          "ap": 0.33998721055183106,
+          "f1": 0.36666666666666664,
+          "recall": 0.5789473684210527,
+          "precision": 0.2682926829268293,
+          "accuracy": 0.703125
+        },
+        {
+          "auc": 0.7083506439551309,
+          "ap": 0.3782298600190602,
+          "f1": 0.39520958083832336,
+          "recall": 0.39759036144578314,
+          "precision": 0.39285714285714285,
+          "accuracy": 0.7487562189054726
+        },
+        {
+          "auc": 0.6104885213796105,
+          "ap": 0.279044868199666,
+          "f1": 0.3402061855670103,
+          "recall": 0.3626373626373626,
+          "precision": 0.32038834951456313,
+          "accuracy": 0.7414141414141414
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CA_PCT"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CD_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 19,
+      "pid": 38,
+      "k": 13,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 10,
+        "n_estimators": 500,
+        "max_depth": 2,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.8
+      },
+      "auc": 0.6037273783600718,
+      "ap": 0.22422193934793758,
+      "f1": 0.2744508744736556,
+      "recall": 0.5690993872264898,
+      "precision": 0.18456812576531312,
+      "accuracy": 0.5799395757173962,
+      "inner_metrics": [
+        {
+          "auc": 0.6091589861751152,
+          "ap": 0.08866598082376072,
+          "f1": 0.11764705882352941,
+          "recall": 0.35714285714285715,
+          "precision": 0.07042253521126761,
+          "accuracy": 0.7137404580152672
+        },
+        {
+          "auc": 0.49917578934020873,
+          "ap": 0.13052678863129719,
+          "f1": 0.2096069868995633,
+          "recall": 0.4067796610169492,
+          "precision": 0.1411764705882353,
+          "accuracy": 0.6065217391304348
+        },
+        {
+          "auc": 0.6050217286335104,
+          "ap": 0.2546954347453886,
+          "f1": 0.2815533980582524,
+          "recall": 0.7631578947368421,
+          "precision": 0.17261904761904762,
+          "accuracy": 0.421875
+        },
+        {
+          "auc": 0.7230804094119424,
+          "ap": 0.40032238021704575,
+          "f1": 0.4575645756457565,
+          "recall": 0.7469879518072289,
+          "precision": 0.32978723404255317,
+          "accuracy": 0.6343283582089553
+        },
+        {
+          "auc": 0.5821999782395822,
+          "ap": 0.2468991123221957,
+          "f1": 0.3058823529411765,
+          "recall": 0.5714285714285714,
+          "precision": 0.20883534136546184,
+          "accuracy": 0.5232323232323233
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 20,
+      "pid": 45,
+      "k": 5,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 10,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6698281401804589,
+      "ap": 0.2702665922366951,
+      "f1": 0.0047619047619047615,
+      "recall": 0.0024096385542168677,
+      "precision": 0.2,
+      "accuracy": 0.8564096065180189,
+      "inner_metrics": [
+        {
+          "auc": 0.6785714285714286,
+          "ap": 0.10941296339749584,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.9465648854961832
+        },
+        {
+          "auc": 0.6422925736506192,
+          "ap": 0.22262920196030697,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8717391304347826
+        },
+        {
+          "auc": 0.6737083534524385,
+          "ap": 0.34777245152735725,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8515625
+        },
+        {
+          "auc": 0.7091815538014126,
+          "ap": 0.38231678251958817,
+          "f1": 0.023809523809523808,
+          "recall": 0.012048192771084338,
+          "precision": 1.0,
+          "accuracy": 0.7960199004975125
+        },
+        {
+          "auc": 0.6453867914263953,
+          "ap": 0.28920156177872713,
+          "f1": 0.0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "accuracy": 0.8161616161616162
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 21,
+      "pid": 1,
+      "k": 13,
+      "params": {
+        "subsample": 1.0,
+        "reg_lambda": 0.1,
+        "n_estimators": 100,
+        "max_depth": 2,
+        "learning_rate": 0.01,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.6991819863427674,
+      "ap": 0.24179910276225688,
+      "f1": 0.33033295140628577,
+      "recall": 0.6299985130353886,
+      "precision": 0.22814988856173574,
+      "accuracy": 0.6415107376380952,
+      "inner_metrics": [
+        {
+          "auc": 0.7816820276497696,
+          "ap": 0.14376479519629995,
+          "f1": 0.24242424242424243,
+          "recall": 0.5714285714285714,
+          "precision": 0.15384615384615385,
+          "accuracy": 0.8091603053435115
+        },
+        {
+          "auc": 0.7413246544655311,
+          "ap": 0.2440139351169558,
+          "f1": 0.3263157894736842,
+          "recall": 0.5254237288135594,
+          "precision": 0.2366412213740458,
+          "accuracy": 0.7217391304347827
+        },
+        {
+          "auc": 0.601158860453887,
+          "ap": 0.19057797299866852,
+          "f1": 0.2814070351758794,
+          "recall": 0.7368421052631579,
+          "precision": 0.17391304347826086,
+          "accuracy": 0.44140625
+        },
+        {
+          "auc": 0.7162254031801185,
+          "ap": 0.352656697192836,
+          "f1": 0.4316546762589928,
+          "recall": 0.7228915662650602,
+          "precision": 0.3076923076923077,
+          "accuracy": 0.6069651741293532
+        },
+        {
+          "auc": 0.6555189859645305,
+          "ap": 0.2779821133065241,
+          "f1": 0.3698630136986301,
+          "recall": 0.5934065934065934,
+          "precision": 0.26865671641791045,
+          "accuracy": 0.6282828282828283
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "FE_PCT",
+          "MG_PCT",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 22,
+      "pid": 10,
+      "k": 2,
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.6
+      },
+      "auc": 0.6472876826700371,
+      "ap": 0.23697765542162497,
+      "f1": 0.24501313086866147,
+      "recall": 0.2621958794190988,
+      "precision": 0.2598376690850281,
+      "accuracy": 0.7894732024649305,
+      "inner_metrics": [
+        {
+          "auc": 0.6536578341013826,
+          "ap": 0.10961974519809538,
+          "f1": 0.19230769230769232,
+          "recall": 0.35714285714285715,
+          "precision": 0.13157894736842105,
+          "accuracy": 0.8396946564885496
+        },
+        {
+          "auc": 0.6780717697282219,
+          "ap": 0.23384192485690436,
+          "f1": 0.20618556701030927,
+          "recall": 0.1694915254237288,
+          "precision": 0.2631578947368421,
+          "accuracy": 0.8326086956521739
+        },
+        {
+          "auc": 0.6200507001448575,
+          "ap": 0.26730116834430856,
+          "f1": 0.2857142857142857,
+          "recall": 0.3157894736842105,
+          "precision": 0.2608695652173913,
+          "accuracy": 0.765625
+        },
+        {
+          "auc": 0.6498659213657136,
+          "ap": 0.3003529344134264,
+          "f1": 0.24817518248175183,
+          "recall": 0.20481927710843373,
+          "precision": 0.3148148148148148,
+          "accuracy": 0.7437810945273632
+        },
+        {
+          "auc": 0.6347921880100098,
+          "ap": 0.27377250429539024,
+          "f1": 0.2926829268292683,
+          "recall": 0.26373626373626374,
+          "precision": 0.3287671232876712,
+          "accuracy": 0.7656565656565657
+        }
+      ],
+      "inner_features": [
+        [
+          "BI_PPM",
+          "NI_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "CA_PCT"
+        ],
+        [
+          "BI_PPM",
+          "SN_PPM"
+        ],
+        [
+          "BI_PPM",
+          "CO_PPM"
+        ]
+      ]
+    },
+    {
+      "protocolo": "E4",
+      "modelo": "XGBoost",
+      "fold": 0,
+      "cenario": "S6_MI",
+      "folha": "Augusto Severo",
+      "candidate": 23,
+      "pid": 46,
+      "k": 7,
+      "params": {
+        "subsample": 0.6,
+        "reg_lambda": 1,
+        "n_estimators": 500,
+        "max_depth": 2,
+        "learning_rate": 0.3,
+        "colsample_bytree": 1.0
+      },
+      "auc": 0.5963306380754956,
+      "ap": 0.2181131864944957,
+      "f1": 0.21847616644128273,
+      "recall": 0.21524002904009998,
+      "precision": 0.23078059878059878,
+      "accuracy": 0.7896696810585708,
+      "inner_metrics": [
+        {
+          "auc": 0.5285138248847926,
+          "ap": 0.07048116981660581,
+          "f1": 0.05555555555555555,
+          "recall": 0.07142857142857142,
+          "precision": 0.045454545454545456,
+          "accuracy": 0.8702290076335878
+        },
+        {
+          "auc": 0.5965171816222156,
+          "ap": 0.2051058443654848,
+          "f1": 0.14583333333333334,
+          "recall": 0.11864406779661017,
+          "precision": 0.1891891891891892,
+          "accuracy": 0.8217391304347826
+        },
+        {
+          "auc": 0.6265089328826654,
+          "ap": 0.23922488266726913,
+          "f1": 0.29545454545454547,
+          "recall": 0.34210526315789475,
+          "precision": 0.26,
+          "accuracy": 0.7578125
+        },
+        {
+          "auc": 0.6652944064659893,
+          "ap": 0.3445008693624069,
+          "f1": 0.35135135135135137,
+          "recall": 0.3132530120481928,
+          "precision": 0.4,
+          "accuracy": 0.7611940298507462
+        },
+        {
+          "auc": 0.5648188445218149,
+          "ap": 0.23125316626071205,
+          "f1": 0.2441860465116279,
+          "recall": 0.23076923076923078,
+          "precision": 0.25925925925925924,
+          "accuracy": 0.7373737373737373
+        }
+      ],
+      "inner_features": [
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CA_PCT",
+          "CO_PPM",
+          "NI_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "CD_PPM",
+          "CA_PCT",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "ZN_PPM",
+          "CU_PPM",
+          "CA_PCT"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "SN_PPM",
+          "NB_PPM",
+          "CD_PPM",
+          "PB_PPM",
+          "CO_PPM"
+        ],
+        [
+          "MO_PPM",
+          "BI_PPM",
+          "NB_PPM",
+          "CU_PPM",
+          "PB_PPM",
+          "CO_PPM",
+          "NI_PPM"
+        ]
+      ]
+    }
+  ]
+}
